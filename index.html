@@ -1,0 +1,975 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Naked Nature® · Wild Flavours · Fruit+Nuts+Seeds Chewy Bars</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Naked Nature chewy bars. Fruit, nuts and seeds. 8g of protein, vegan friendly, no artificial flavours or colours.">
+<meta name="theme-color" content="#321A21">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23321A21'/%3E%3Ctext x='32' y='42' font-family='Arial Black,Arial' font-weight='900' font-size='26' text-anchor='middle' fill='%23EEE0C8'%3ENN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@300;400;900&family=Bebas+Neue&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#321A21;--plum2:#22111A;--plum3:#3f2029;--cream:#EEE0C8;--lime:#95C940;--orange:#F26C29;
+  --green:#2DB34A;--chart:#C6D92E;--forest:#009B5E;--pink:#F06EA9;--red:#E85650;
+  --tang:#F26A21;--yellow:#FFDD00;--amber:#F7941D;--olive:#CBC82A;--purple:#812990;--blue:#4684C5;
+  --hand:'Londrina Solid',Impact,sans-serif;--sub:'Bebas Neue',Impact,sans-serif;--body:'Roboto Condensed','Helvetica Neue',Arial,sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.34,1.56,.64,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden;overflow-x:clip}
+body{background:var(--plum);color:var(--cream);font:400 18px/1.55 var(--body);max-width:100%;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+svg{display:block}
+::selection{background:var(--yellow);color:var(--plum)}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+section[id]{scroll-margin-top:70px}
+.wd{display:inline-block;white-space:nowrap;font-weight:inherit}
+.fname{-webkit-text-stroke:1.5px rgba(50,26,33,.5);paint-order:stroke fill}
+.wild span{display:inline-block;transform:rotate(var(--r,0deg)) translateY(var(--y,0));transition:transform .35s var(--spring)}
+.wild:hover span{transform:rotate(calc(var(--r,0deg)*-1.4)) translateY(-4px)}
+.proto{background:var(--yellow);color:var(--plum);text-align:center;font:700 12px/1 var(--body);padding:7px 10px;letter-spacing:.06em;position:relative;z-index:60}
+.kicker{display:inline-flex;align-items:center;gap:10px;font:400 17px/1 var(--sub);letter-spacing:.32em;color:var(--lime);margin-bottom:18px}
+.kicker:before{content:"+";font:900 22px/1 var(--hand);color:var(--orange);letter-spacing:0}
+.h2{font:900 clamp(52px,7.6vw,104px)/.88 var(--hand);margin-bottom:22px;letter-spacing:.005em}
+.intro{max-width:34em;font-size:19px;opacity:.88}
+.sec{padding:130px 0;position:relative}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(34,17,26,.86);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 rgba(238,224,200,.08)}
+header .wrap{display:flex;align-items:center;gap:18px;height:72px}
+.logo{text-decoration:none;display:flex;flex-direction:column;line-height:.8}
+.logo b{font:900 31px/1 var(--hand);letter-spacing:.02em}
+.logo b sup{font:700 10px var(--body);vertical-align:top;margin-left:2px}
+.logo small{font:400 12px/1 var(--sub);letter-spacing:.38em;opacity:.85;margin-top:4px;padding-left:18px}
+nav{margin-left:auto;display:flex;gap:30px;align-items:center}
+nav a{text-decoration:none;font:400 19px/1 var(--sub);letter-spacing:.14em;opacity:.82;position:relative}
+nav a:not(.btn):after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;border-radius:3px;background:var(--orange);transform:scaleX(0);transition:transform .3s var(--ease)}
+nav a:hover{opacity:1}nav a:not(.btn):hover:after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font:400 21px/1 var(--sub);letter-spacing:.1em;padding:16px 26px 15px;border-radius:999px;background:var(--orange);color:var(--plum);border:0;cursor:pointer;transition:transform .25s var(--spring),box-shadow .25s;box-shadow:0 6px 0 #a3401a,0 14px 30px rgba(242,108,41,.25)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 9px 0 #a3401a,0 20px 40px rgba(242,108,41,.35)}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #a3401a}
+.btn.lime{background:var(--lime);box-shadow:0 6px 0 #5a861d,0 14px 30px rgba(149,201,64,.25)}
+.btn.ghost{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 2px rgba(238,224,200,.7)}
+.btn.ghost:hover{background:var(--cream);color:var(--plum)}
+.btn.dark{background:var(--plum);color:var(--cream);box-shadow:0 6px 0 #000,0 14px 30px rgba(0,0,0,.25)}
+nav .btn{padding:12px 20px 11px;font-size:18px;opacity:1}
+.btn .arr{transition:transform .3s var(--ease)}.btn:hover .arr{transform:translateX(4px)}
+.mtoggle{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.menubtn{display:none;margin-left:auto;width:48px;height:48px;border-radius:16px;background:rgba(238,224,200,.1);align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer;position:relative;touch-action:manipulation}
+.menubtn:before{content:"";position:absolute;inset:-8px}
+.menubtn i{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--cream);transition:transform .3s var(--ease),opacity .2s}
+.mtoggle:checked~.wrap .menubtn i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.mtoggle:checked~.wrap .menubtn i:nth-child(2){opacity:0}
+.mtoggle:checked~.wrap .menubtn i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.mmenu{display:none;padding:6px 20px 22px;gap:10px;grid-template-columns:1fr 1fr;background:rgba(34,17,26,.96)}
+.mtoggle:checked~.mmenu{display:grid}
+.mmenu a{text-decoration:none;padding:20px 12px;border-radius:22px;font:400 24px/1 var(--sub);letter-spacing:.1em;color:var(--plum);text-align:center;animation:mIn .45s var(--spring) both}
+.mmenu a:nth-child(2){animation-delay:.04s}.mmenu a:nth-child(3){animation-delay:.08s}.mmenu a:nth-child(4){animation-delay:.12s}.mmenu a:nth-child(5){animation-delay:.16s}.mmenu a:nth-child(6){animation-delay:.2s}
+@keyframes mIn{from{opacity:0;transform:translateY(12px) scale(.94)}}
+
+/* ---------- product wrapper ---------- */
+.barbox{width:calc(170px*var(--s,1));height:calc(440px*var(--s,1));position:relative;flex:none}
+.bar{position:absolute;top:0;left:0;width:170px;height:440px;transform:scale(var(--s,1));transform-origin:0 0;filter:drop-shadow(0 30px 34px rgba(0,0,0,.5))}
+.bar svg.shape{position:absolute;inset:0;width:100%;height:100%}
+.bar .in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;text-align:center;color:var(--cream);padding:0 12px}
+.bar .hsr{position:absolute;top:24px;right:16px;width:34px;height:34px;border-radius:50%;background:#fff;color:#1d1d1d;display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px solid #1d1d1d;font:700 11px/1 var(--body)}
+.bar .hsr small{font-size:4.6px;letter-spacing:.02em;margin-top:1px}
+.bar .bn{margin-top:66px;font:900 19px/1 var(--hand);letter-spacing:.02em;color:var(--plum)}
+.bar .bn small{display:block;font:400 7px/1 var(--sub);letter-spacing:.32em;margin-top:2px}
+.bar .cac{margin-top:9px;align-self:flex-end;margin-right:4px;background:var(--cream);color:var(--plum);border-radius:999px;font:400 12px/1 var(--sub);letter-spacing:.08em;padding:5px 8px 4px;position:relative}
+.bar .cac:before{content:"+";position:absolute;top:-13px;left:50%;transform:translateX(-50%);color:var(--cream);font:900 16px var(--hand)}
+.bar .fl{margin-top:2px;font:900 58px/.86 var(--hand)}
+.bar .fl div{white-space:nowrap}
+.bar .tag{margin-top:12px;font:400 11px/1 var(--sub);letter-spacing:.1em;white-space:nowrap}
+.bar .cb{font:400 24px/1 var(--sub);letter-spacing:.06em;white-space:nowrap}
+.bar ul{list-style:none;font:400 8px/1.3 var(--sub);letter-spacing:.06em;margin-top:5px;white-space:nowrap}
+.bar ul li:before{content:"+ "}
+.bar .g{font:400 10px/1 var(--sub);margin-top:4px;opacity:.9}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:calc(100svh - 100px);display:flex;align-items:center;padding:40px 0 110px;overflow:hidden;margin-top:-72px;padding-top:112px}
+.hero .glow{position:absolute;inset:-20%;background:
+  radial-gradient(42% 38% at 72% 42%,rgba(242,108,41,.32),transparent 70%),
+  radial-gradient(34% 34% at 60% 72%,rgba(149,201,64,.22),transparent 70%),
+  radial-gradient(30% 30% at 88% 18%,rgba(240,110,169,.18),transparent 70%);pointer-events:none;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-3%,2%) scale(1.06)}}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;position:relative;width:100%}
+.hero .im{font:400 38px/1 var(--hand);opacity:.92;margin-bottom:-4px}
+.hero h1{font:900 clamp(92px,14.5vw,200px)/.84 var(--hand);height:.9em;white-space:nowrap}
+.hero h1 span{display:inline-block;animation:drop .7s var(--spring) both;animation-delay:calc(var(--i)*55ms)}
+@keyframes drop{from{opacity:0;transform:translateY(-60%) rotate(-14deg) scale(.6)}}
+.hero .by{font:400 clamp(28px,3.6vw,44px)/1 var(--sub);letter-spacing:.28em;opacity:.9;margin-top:10px}
+.hero p.lead{font-size:20px;max-width:28em;margin:28px 0 34px;opacity:.9}
+.hero p.lead b{color:var(--yellow)}
+.ctas{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;margin-top:38px;flex-wrap:wrap}
+.trust div{display:flex;align-items:center;gap:10px;font:400 16px/1.05 var(--sub);letter-spacing:.12em;opacity:.85}
+.trust i{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 15px/1 var(--hand);font-style:normal;color:var(--plum)}
+.stage{position:relative;height:620px;perspective:1100px}
+.stage .tilt{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s var(--ease)}
+.stage .b1,.stage .b2{position:absolute;top:50%;left:50%}
+.stage .b1{--s:1.14;transform:translate(-108%,-52%) rotate(-11deg) translateZ(40px)}
+.stage .b2{--s:1.14;transform:translate(4%,-46%) rotate(9deg) translateZ(80px)}
+.stage .b1 .bar{animation:bob 6.5s ease-in-out infinite}
+.stage .b2 .bar{animation:bob 6.5s ease-in-out -3.2s infinite}
+@keyframes bob{50%{translate:0 -16px}}
+.float{position:absolute;will-change:transform;transition:transform .6s var(--ease)}
+.float svg{width:100%;height:100%;animation:spin 14s ease-in-out infinite alternate}
+@keyframes spin{to{transform:rotate(18deg) translateY(-10px)}}
+.scrollcue{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);font:400 14px/1 var(--sub);letter-spacing:.3em;opacity:.7;display:flex;flex-direction:column;align-items:center;gap:10px}
+.scrollcue i{width:24px;height:38px;border-radius:14px;border:2px solid var(--cream);position:relative}
+.scrollcue i:after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;border-radius:2px;background:var(--cream);transform:translateX(-50%);animation:wheel 1.8s ease-in-out infinite}
+@keyframes wheel{60%{transform:translate(-50%,10px);opacity:0}100%{opacity:0}}
+
+/* ---------- marquee ---------- */
+.strips{position:relative;height:150px;margin:-40px 0 0;z-index:3}
+.strip{position:absolute;left:-5%;right:-5%;overflow:hidden;padding:17px 0;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.strip.s1{background:var(--cream);color:var(--plum);transform:rotate(-2.4deg);top:30px;z-index:2}
+.strip.s2{background:var(--orange);color:var(--plum);transform:rotate(2deg);top:42px;z-index:1}
+.strip .row{display:flex;white-space:nowrap;width:max-content;animation:mq 36s linear infinite;font:400 30px/1 var(--sub);letter-spacing:.1em}
+.strip.s2 .row{animation-direction:reverse;animation-duration:44s}
+.strip .row span{display:flex;align-items:center;gap:34px;padding-right:34px}
+.strip .row span:after{content:"+";font:900 36px/1 var(--hand);color:var(--orange)}
+.strip.s2 .row span:after{color:var(--cream)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- flavour switcher ---------- */
+.flav{--c:var(--chart);--c2:#8fa21f;background:var(--c);color:var(--plum);transition:background .7s var(--ease);overflow:hidden;padding:120px 0 110px}
+.flav .wrap{position:relative}
+.flav .ghost{position:absolute;left:50%;top:50%;transform:translate(-50%,-52%);font:900 clamp(140px,26vw,380px)/.8 var(--hand);color:transparent;-webkit-text-stroke:2px rgba(50,26,33,.16);white-space:nowrap;pointer-events:none;transition:opacity .4s}
+.ftabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:40px;position:relative;z-index:2}
+.ftab{font:400 20px/1 var(--sub);letter-spacing:.12em;padding:14px 22px 13px;border-radius:999px;border:2px solid var(--plum);background:transparent;color:var(--plum);cursor:pointer;transition:all .3s var(--ease)}
+.ftab[aria-selected=true]{background:var(--plum);color:var(--cream)}
+.ftab small{font-size:12px;opacity:.7;margin-left:6px}
+.fgrid{display:grid;grid-template-columns:1fr auto 1fr;gap:50px;align-items:center;position:relative;z-index:2}
+.fname{font:900 clamp(60px,7vw,100px)/.86 var(--hand);margin-bottom:18px}
+.fdesc{font-size:19px;max-width:22em;opacity:.9;margin-bottom:24px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{font:400 16px/1 var(--sub);letter-spacing:.1em;padding:9px 13px 8px;border-radius:999px;background:var(--plum);color:var(--cream)}
+.pill.o{background:transparent;color:var(--plum);box-shadow:inset 0 0 0 2px var(--plum)}
+.fbar{--s:1.25;position:relative}
+.fbar .barbox{transition:transform .7s var(--spring),opacity .4s}
+.fbar.swap .barbox{transform:translateY(40px) rotate(14deg) scale(.85);opacity:0}
+.fbar:before{content:"";position:absolute;left:50%;bottom:-30px;width:230px;height:40px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(0,0,0,.35),transparent);filter:blur(4px)}
+.fbar{display:flex;flex-direction:column;align-items:center}
+.flip{perspective:1300px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.flip:active{cursor:grabbing}
+.card3d{position:relative;transform-style:preserve-3d;transform:rotateY(var(--ry,0deg));transition:transform 1s var(--spring)}
+.card3d.drag{transition:none}
+.face{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face.back{position:absolute;inset:0;transform:rotateY(180deg)}
+.turn{margin-top:34px;display:inline-flex;align-items:center;gap:8px;font:400 19px/1 var(--sub);letter-spacing:.12em;padding:13px 20px 12px;border-radius:999px;border:0;background:var(--plum);color:var(--cream);cursor:pointer;box-shadow:0 5px 0 rgba(0,0,0,.35);transition:transform .25s var(--spring)}
+.turn:hover{transform:translateY(-2px)}
+.turn .ic{display:inline-block;font-size:22px;transition:transform .6s var(--spring)}
+.turn:hover .ic{transform:rotate(200deg)}
+.hint{margin-top:12px;font:400 13px/1 var(--sub);letter-spacing:.22em;opacity:.6}
+.bar.back .in{padding:0 14px}
+.spin360{animation:s360 .9s cubic-bezier(.5,0,.3,1)}
+@keyframes s360{to{transform:rotateY(360deg)}}
+.flipwrap{position:relative;--sp:1}
+.orbit{position:absolute;inset:0;pointer-events:none;z-index:3}
+.fi{position:absolute;left:50%;top:50%;width:90px;margin:-45px 0 0 -45px;display:flex;flex-direction:column;align-items:center;gap:6px;opacity:0;
+  transform:translate(0,0) scale(.15) rotate(-40deg);transition:transform 1s var(--spring),opacity .45s;transition-delay:calc(var(--k)*70ms)}
+.fi svg{width:76px;height:76px;filter:drop-shadow(0 12px 14px rgba(0,0,0,.28));animation:fbob 4.2s ease-in-out infinite;animation-delay:calc(var(--k)*-.7s)}
+.fi span{font:400 14px/1 var(--sub);letter-spacing:.1em;background:var(--plum);color:var(--cream);padding:6px 9px 5px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 14px rgba(0,0,0,.2)}
+.fi.star span{background:var(--cream);color:var(--plum)}
+.flipped .fi{opacity:1;transform:translate(calc(var(--x)*var(--sp)),calc(var(--y)*var(--sp))) scale(1) rotate(0)}
+@keyframes fbob{50%{transform:translateY(-12px) rotate(9deg)}}
+.formula .ing svg{animation:fbob 5s ease-in-out infinite;animation-delay:calc(var(--i)*-.55s)}
+@media(max-width:760px){.flipwrap{--sp:.5}.fi{width:70px;margin:-35px 0 0 -35px}.fi svg{width:54px;height:54px}.fi span{font-size:11px}}
+.bk-top{margin-top:30px;font:900 26px/.9 var(--hand);color:var(--plum)}
+.bk-top small{display:block;font:400 9px/1 var(--sub);letter-spacing:.3em;margin-top:4px}
+.bk-nn{position:absolute;top:66px;left:50%;transform:translateX(-50%);width:34px;height:34px;border-radius:50%;border:2.5px solid var(--plum);color:var(--plum);display:flex;align-items:center;justify-content:center;font:900 15px/1 var(--hand)}
+.bk-h{margin-top:56px;font:400 13px/1 var(--sub);letter-spacing:.2em;align-self:flex-start}
+.bk-list{list-style:none;align-self:stretch;text-align:left;margin-top:6px}
+.bk-list li{display:flex;align-items:center;gap:6px;font:400 11.5px/1 var(--sub);letter-spacing:.08em;padding:3.2px 0;border-bottom:1px dashed rgba(238,224,200,.14);opacity:0;transform:translateX(-8px);transition:opacity .4s,transform .4s}
+.bk-list li i{width:7px;height:7px;border-radius:50%;flex:none}
+.bk-list li.star{font-size:12.5px}
+.flipped .bk-list li{opacity:1;transform:none;transition-delay:calc(.35s + var(--k)*60ms)}
+.bk-row{display:flex;gap:8px;align-items:center;align-self:stretch;margin-top:10px}
+.bk-pro{width:56px;height:56px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--plum);font:900 22px/.85 var(--hand);flex:none}
+.bk-pro small{font:400 7px/1 var(--sub);letter-spacing:.1em}
+.bk-meta{font:400 8.5px/1.35 var(--sub);letter-spacing:.07em;text-align:left;opacity:.9}
+.bk-fine{margin-top:auto;margin-bottom:22px;font:400 7px/1.2 var(--body);opacity:.55}
+.fside h4{font:400 18px/1 var(--sub);letter-spacing:.24em;margin-bottom:16px;opacity:.75}
+.keys{display:grid;gap:14px}
+.key{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.28);border-radius:22px;padding:12px 18px 12px 12px;backdrop-filter:blur(4px)}
+.key svg{width:58px;height:58px;flex:none}
+.key b{display:block;font:900 26px/1 var(--hand)}
+.key span{font-size:15px;opacity:.8}
+.fnav{display:none}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--plum2)}
+.stat{padding:56px 20px;text-align:center;border-right:1px solid rgba(238,224,200,.08)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font:900 clamp(60px,7vw,92px)/.9 var(--hand)}
+.stat span{font:400 17px/1.1 var(--sub);letter-spacing:.18em;opacity:.8}
+
+/* ---------- formula ---------- */
+.light{background:var(--cream);color:var(--plum)}
+.light .kicker{color:var(--tang)}
+.formula{display:grid;grid-template-columns:1.25fr auto .9fr auto .9fr;gap:22px;align-items:center;margin-top:70px}
+.base{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ing{aspect-ratio:1;border-radius:58% 42% 55% 45%/48% 58% 42% 52%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font:400 16px/1 var(--sub);letter-spacing:.06em;color:var(--plum);padding:6px;transition:transform .4s var(--spring);opacity:0;transform:scale(.4) rotate(-20deg)}
+.ing svg{width:46%;height:46%;margin-bottom:4px}
+.ing:nth-child(even){border-radius:45% 55% 40% 60%/55% 45% 58% 42%}
+.in .ing{opacity:1;transform:none;transition-delay:calc(var(--i)*70ms)}
+.ing:hover{transform:scale(1.1) rotate(-6deg)!important}
+.op{font:900 100px/1 var(--hand);color:var(--tang)}
+.mix{display:flex;flex-direction:column;gap:14px}
+.mix .ing{aspect-ratio:auto;padding:22px 10px 18px;font-size:22px;border-radius:40px}
+.mix .ing svg{width:56px;height:56px}
+.eq{display:flex;justify-content:center}
+.eq .barbox{--s:.62}
+.inout{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:80px}
+.col{border-radius:34px;padding:38px}
+.col.yes{background:#fff}
+.col.no{background:var(--plum);color:var(--cream)}
+.col h3{font:900 44px/1 var(--hand);margin-bottom:20px}
+.col ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}
+.col li{display:flex;gap:12px;align-items:flex-start;font-size:17px}
+.col li i{flex:none;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 16px/1 var(--hand);font-style:normal;margin-top:-1px}
+.col.yes li i{background:var(--lime);color:var(--plum)}
+.col.no li i{background:var(--red);color:var(--cream)}
+.col.no li{text-decoration:line-through;text-decoration-color:rgba(232,86,80,.8);text-decoration-thickness:2px}
+.fine{font-size:13px;opacity:.6;margin-top:18px}
+
+/* ---------- story (scroll fill) ---------- */
+.story{padding:150px 0}
+.fill{font:900 clamp(44px,6.4vw,92px)/.98 var(--hand)}
+.fill .w{color:rgba(238,224,200,.14);transition:color .3s}
+.fill .w.on{color:var(--cream)}
+.fill .w.hl.on{color:var(--yellow)}
+.fill .w.hl2.on{color:var(--lime)}
+.fill .w.hl3.on{color:var(--pink)}
+.story .cols{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:80px}
+.story p{font-size:20px;opacity:.88}
+.story p b{color:var(--yellow);font-weight:700}
+.sign{display:flex;align-items:center;gap:18px;margin-top:30px}
+.mini{width:84px;height:84px;border-radius:50%;border:5px solid var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none}
+.mini b{font:900 38px/.8 var(--hand)}
+.mini small{font:400 8px/1 var(--sub);letter-spacing:.14em;margin-top:3px}
+
+/* ---------- compost ---------- */
+.compost{background:var(--forest);color:var(--cream);overflow:hidden}
+.compost .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.compost .h2 span{color:var(--yellow)}
+.cycle{position:relative;aspect-ratio:1;max-width:440px;margin:0 auto;width:100%}
+.cycle .ring{position:absolute;inset:0;border-radius:50%;border:3px dashed rgba(238,224,200,.4);animation:rot 40s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.cycle .step{position:absolute;width:132px;height:132px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font:400 17px/1.05 var(--sub);letter-spacing:.08em;color:var(--plum);box-shadow:0 16px 30px rgba(0,0,0,.2)}
+.cycle .step b{font:900 34px/1 var(--hand)}
+.cycle .c1{top:-20px;left:50%;transform:translateX(-50%);background:var(--yellow)}
+.cycle .c2{bottom:10px;right:-10px;background:var(--cream)}
+.cycle .c3{bottom:10px;left:-10px;background:var(--lime)}
+.cycle .mid{position:absolute;inset:32%;display:flex;align-items:center;justify-content:center}
+.cycle .mid svg{width:100%;height:100%}
+
+/* ---------- build a box ---------- */
+.box{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-top:60px}
+.crate{background:linear-gradient(180deg,#4a2530,var(--plum2));border-radius:34px;padding:26px;box-shadow:inset 0 0 0 2px rgba(238,224,200,.1),0 40px 80px rgba(0,0,0,.35);position:relative}
+.crate .lid{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.crate .lid b{font:900 32px/1 var(--hand)}
+.crate .lid span{font:400 18px/1 var(--sub);letter-spacing:.14em;opacity:.8}
+.slots{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.slot{aspect-ratio:.42;border-radius:12px;background:rgba(0,0,0,.25);box-shadow:inset 0 0 0 2px rgba(238,224,200,.08);position:relative;overflow:hidden}
+.slot i{position:absolute;inset:0;border-radius:12px;transform:translateY(-110%);transition:transform .5s var(--spring)}
+.slot.f i{transform:none}
+.slot i:after{content:"";position:absolute;left:0;right:0;top:0;height:27%;background:var(--t)}
+.slot i{background:#2a151c}
+.slot i b{position:absolute;left:0;right:0;top:36%;text-align:center;font:900 15px/.9 var(--hand);color:var(--t);writing-mode:vertical-rl;transform:rotate(180deg);margin:0 auto;width:100%;display:flex;align-items:center;justify-content:center}
+.meter{height:10px;border-radius:999px;background:rgba(238,224,200,.1);margin-top:20px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--lime),var(--yellow),var(--orange));border-radius:999px;transition:width .5s var(--ease)}
+.pick{display:grid;gap:14px}
+.prow{display:flex;align-items:center;gap:16px;background:rgba(238,224,200,.06);border-radius:24px;padding:14px 16px;box-shadow:inset 0 0 0 1px rgba(238,224,200,.12)}
+.prow .sw{width:52px;height:52px;border-radius:16px;flex:none;display:flex;align-items:center;justify-content:center}
+.prow .sw svg{width:38px;height:38px}
+.prow .nm{flex:1;min-width:0}
+.prow .nm b{display:block;font:900 26px/1 var(--hand)}
+.prow .nm span{font-size:14px;opacity:.7}
+.step-ctl{display:flex;align-items:center;gap:6px}
+.step-ctl button{width:42px;height:42px;border-radius:50%;border:0;background:var(--cream);color:var(--plum);font:900 24px/1 var(--hand);cursor:pointer;transition:transform .2s var(--spring)}
+.step-ctl button:hover{transform:scale(1.1)}
+.step-ctl button:active{transform:scale(.9)}
+.step-ctl output{min-width:32px;text-align:center;font:900 26px/1 var(--hand)}
+.prow.soon{opacity:.55}
+.boxcta{margin-top:10px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.boxmsg{font:400 18px/1.1 var(--sub);letter-spacing:.1em;opacity:.85}
+
+/* ---------- social wall ---------- */
+.wall{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:260px;gap:16px;margin-top:50px}
+.tile{border-radius:30px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;color:var(--plum);transition:transform .5s var(--spring)}
+.tile:hover{transform:rotate(-1.5deg) scale(1.02)}
+.tile.big{grid-column:span 2;grid-row:span 2}
+.tile .t{font:900 44px/.9 var(--hand)}
+.tile.big .t{font-size:clamp(70px,8vw,120px)}
+.tile .h{font:400 16px/1 var(--sub);letter-spacing:.14em}
+.tile svg.deco{position:absolute;right:-20px;bottom:-20px;width:150px;height:150px;opacity:.95}
+.tee{position:absolute;inset:16% 14% 10%;background:var(--plum);clip-path:polygon(28% 0,40% 6%,60% 6%,72% 0,100% 14%,90% 34%,80% 30%,80% 100%,20% 100%,20% 30%,10% 34%,0 14%);display:flex;flex-direction:column;align-items:center;justify-content:center;padding-top:6%}
+.tee .wild{font:900 clamp(28px,3.6vw,52px)/.9 var(--hand)}
+.tee small{font:400 clamp(11px,1.2vw,16px)/1 var(--sub);letter-spacing:.2em;color:var(--cream);margin-top:4px}
+
+/* ---------- next ---------- */
+.next{background:var(--cream);color:var(--plum);overflow:hidden}
+.next .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.next .big{font:900 clamp(76px,11vw,150px)/.84 var(--hand)}
+.next .soonbadge{display:inline-block;background:var(--plum);color:var(--yellow);font:400 18px/1 var(--sub);letter-spacing:.2em;padding:10px 16px 9px;border-radius:999px;margin-bottom:20px;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(50,26,33,0),0 0 0 0 rgba(50,26,33,.2)}0%{box-shadow:0 0 0 0 rgba(50,26,33,.35)}}
+.signup{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.signup input{flex:1 1 220px;min-width:0;padding:17px 22px;border-radius:999px;border:2px solid var(--plum);background:#fff;font:400 17px var(--body);color:var(--plum);outline:none}
+.signup input:focus{box-shadow:0 0 0 4px rgba(242,108,41,.35)}
+.note{font-size:13.5px;opacity:.65;margin-top:10px}
+.ok{display:none;margin-top:14px;font:400 22px/1.1 var(--sub);letter-spacing:.08em;color:var(--forest)}
+.nextart{position:relative;height:420px}
+.nextart .float{position:absolute}
+
+/* ---------- wholesale ---------- */
+.ws .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.who{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.who span{font:400 19px/1 var(--sub);letter-spacing:.1em;padding:11px 16px 10px;border-radius:999px;color:var(--plum)}
+.perks{display:grid;gap:14px;margin-top:30px}
+.perks div{display:flex;gap:14px;align-items:center;font-size:17px}
+.perks i{width:42px;height:42px;border-radius:14px;flex:none;display:flex;align-items:center;justify-content:center;font:900 20px/1 var(--hand);font-style:normal;color:var(--plum)}
+form.boxf{background:rgba(238,224,200,.05);border-radius:34px;padding:34px;box-shadow:inset 0 0 0 1px rgba(238,224,200,.14);display:grid;gap:16px}
+form.boxf label{font:400 15px/1 var(--sub);letter-spacing:.16em;opacity:.85;display:block;margin-bottom:8px}
+form.boxf input,form.boxf select,form.boxf textarea{width:100%;min-width:0;padding:15px 17px;border-radius:16px;border:1px solid rgba(238,224,200,.22);background:rgba(0,0,0,.22);color:var(--cream);font:400 17px var(--body);outline:none;transition:border-color .2s,box-shadow .2s}
+form.boxf input:focus,form.boxf select:focus,form.boxf textarea:focus{border-color:var(--lime);box-shadow:0 0 0 4px rgba(149,201,64,.2)}
+form.boxf textarea{min-height:100px;resize:vertical}
+form.boxf .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form.boxf .two>*{min-width:0}
+
+/* ---------- faq ---------- */
+.faq{max-width:860px;margin:50px auto 0}
+.faq details{border-bottom:1px solid rgba(50,26,33,.15)}
+.faq summary{list-style:none;cursor:pointer;padding:26px 0;display:flex;justify-content:space-between;align-items:center;gap:20px;font:900 30px/1.05 var(--hand)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:42px;height:42px;border-radius:50%;background:var(--plum);color:var(--cream);display:flex;align-items:center;justify-content:center;font:900 26px/1 var(--hand);font-style:normal;transition:transform .35s var(--spring),background .3s}
+.faq details[open] summary i{transform:rotate(45deg);background:var(--orange)}
+.faq details p{padding:0 60px 26px 0;font-size:18px;opacity:.85}
+
+/* ---------- footer ---------- */
+footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
+.ftop{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px;margin-bottom:60px}
+.ftop h5{font:400 16px/1 var(--sub);letter-spacing:.24em;opacity:.6;margin-bottom:16px}
+.ftop a{display:block;text-decoration:none;font:400 20px/1.7 var(--sub);letter-spacing:.1em;opacity:.85}
+.ftop a:hover{color:var(--yellow)}
+.mega{font:900 clamp(70px,16.6vw,250px)/.8 var(--hand);white-space:nowrap;text-align:center;letter-spacing:-.005em;margin:0 -2vw}
+.legal{border-top:1px solid rgba(238,224,200,.1);padding-top:22px;margin-top:40px;font-size:13.5px;opacity:.55;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+
+/* ---------- responsive ---------- */
+@media(max-width:1040px){
+  .hero .wrap,.compost .wrap,.next .wrap,.ws .wrap,.box{grid-template-columns:1fr}
+  .hero{min-height:0;padding-top:96px}
+  .hero .wrap{text-align:center}
+  .hero p.lead{margin-left:auto;margin-right:auto}
+  .ctas,.trust{justify-content:center}
+  .stage{height:540px;order:-1;margin-bottom:-20px}
+  .fgrid{grid-template-columns:1fr;text-align:center;justify-items:center;gap:36px}
+  .fdesc{margin-left:auto;margin-right:auto}
+  .pills{justify-content:center}
+  .fside{width:100%;max-width:460px;text-align:left}
+  .formula{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .base{max-width:460px;width:100%}
+  .mix{flex-direction:row;width:100%;max-width:460px}.mix .ing{flex:1}
+  .op{font-size:76px;line-height:.6}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid rgba(238,224,200,.08)}
+  .story .cols{grid-template-columns:1fr;gap:24px}
+  .wall{grid-template-columns:1fr 1fr;grid-auto-rows:220px}
+  .ftop{grid-template-columns:1fr 1fr}
+  .ftop>div:first-child{grid-column:1/-1}
+  .nextart{height:320px}
+}
+@media(max-width:760px){
+  nav{display:none}.menubtn{display:inline-flex}
+  header .wrap{height:64px}
+  .hero{margin-top:-64px;padding-top:84px;padding-bottom:90px}
+  .sec{padding:90px 0}
+  .stage{height:440px}
+  .stage .b1,.stage .b2{--s:.86}
+  .hero h1{font-size:clamp(78px,23vw,140px)}
+  .hero .im{font-size:30px}
+  .scrollcue{display:none}
+  .strips{height:120px;margin-top:-30px}
+  .strip .row{font-size:24px}
+  .flav{padding:90px 0 80px}
+  .fbar{--s:1}
+  .inout{grid-template-columns:1fr}
+  .col{padding:28px}
+  .col ul{grid-template-columns:1fr}
+  .slots{gap:7px}
+  .wall{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:10px}
+  .tile{padding:18px;border-radius:24px}
+  .tile .t{font-size:30px}
+  .tile svg.deco{width:100px;height:100px}
+  form.boxf .two{grid-template-columns:1fr}
+  form.boxf{padding:24px}
+  .faq summary{font-size:24px}
+  .faq details p{padding-right:0}
+  .compost .cycle{max-width:320px}
+  .cycle .step{width:104px;height:104px;font-size:14px}.cycle .step b{font-size:26px}
+  .legal{justify-content:center;text-align:center}
+}
+@media(min-width:761px){.mmenu{display:none!important}}
+@media(max-width:400px){
+  .stage .b1,.stage .b2{--s:.78}
+  .stage{height:400px}
+  .base{gap:8px}.ing{font-size:13px}
+  .stat{padding:40px 10px}
+  .ftop{grid-template-columns:1fr}
+}
+@media(hover:none){.stage .tilt{transition:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.ing{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="proto">PROTOTYPE PREVIEW · not the live Naked Nature website</div>
+
+<header id="hdr">
+  <input type="checkbox" id="mtoggle" class="mtoggle" tabindex="-1" aria-hidden="true">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Naked Nature home"><b>NAKED NATURE<sup>®</sup></b><small>WILD FLAVOURS</small></a>
+    <nav>
+      <a href="#flavours">Flavours</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#story">Our story</a>
+      <a href="#wholesale">Wholesale</a>
+      <a class="btn" href="#box">Build a box</a>
+    </nav>
+    <label for="mtoggle" class="menubtn" role="button" aria-label="Open menu" onclick=""><i></i><i></i><i></i></label>
+  </div>
+  <div class="mmenu" onclick="if(event.target.closest('a'))document.getElementById('mtoggle').checked=false">
+    <a href="#flavours" style="background:var(--chart)">Flavours</a>
+    <a href="#ingredients" style="background:var(--yellow)">Ingredients</a>
+    <a href="#story" style="background:var(--pink)">Our story</a>
+    <a href="#box" style="background:var(--orange)">Build a box</a>
+    <a href="#wholesale" style="background:var(--lime)">Wholesale</a>
+    <a href="#faq" style="background:var(--blue)">FAQ</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="glow"></div>
+  <div class="wrap">
+    <div>
+      <div class="im">I'M</div>
+      <h1 id="word" aria-live="polite">CHEWSY</h1>
+      <div class="by">BY NATURE</div>
+      <p class="lead">Wild fruit, crunchy nuts and seeds, squeezed into one seriously satisfying chewy bar. <b>8g of protein.</b> Vegan friendly. Nothing artificial. Ever.</p>
+      <div class="ctas">
+        <a class="btn" href="#flavours">Find your flavour <span class="arr">→</span></a>
+        <a class="btn ghost" href="#wholesale">Stock us</a>
+      </div>
+      <div class="trust">
+        <div><i style="background:var(--yellow)">4.5</i>HEALTH STAR<br>RATING</div>
+        <div><i style="background:var(--lime)">V</i>VEGAN<br>FRIENDLY</div>
+        <div><i style="background:var(--pink)">♻</i>HOME COMPOSTABLE<br>WRAPPER</div>
+      </div>
+    </div>
+    <div class="stage" id="stage" aria-hidden="true">
+      <div class="tilt" id="tilt">
+        <div class="float" data-d="1.6" style="width:120px;height:120px;top:4%;left:4%" data-ing="orange"></div>
+        <div class="float" data-d="-1.2" style="width:96px;height:96px;top:8%;right:2%" data-ing="pistachio"></div>
+        <div class="float" data-d="2.2" style="width:110px;height:110px;bottom:6%;right:6%" data-ing="fig"></div>
+        <div class="float" data-d="-2" style="width:80px;height:80px;bottom:12%;left:2%" data-ing="date"></div>
+        <div class="float" data-d="1" style="width:64px;height:64px;top:44%;left:-2%" data-ing="leaf"></div>
+        <div class="float" data-d="-1.4" style="width:70px;height:70px;top:40%;right:-3%" data-ing="seeds"></div>
+        <div class="b1"><div class="barbox"><div class="bar" data-bar="pistachio"></div></div></div>
+        <div class="b2"><div class="barbox"><div class="bar" data-bar="orange"></div></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="scrollcue"><i></i>SCROLL TO CHEW</div>
+</section>
+
+<div class="strips" aria-hidden="true">
+  <div class="strip s2"><div class="row" id="r2"></div></div>
+  <div class="strip s1"><div class="row" id="r1"></div></div>
+</div>
+
+<!-- FLAVOUR SWITCHER -->
+<section class="flav" id="flavours">
+  <div class="wrap">
+    <div class="ghost" id="fghost">PISTACHIO</div>
+    <div class="ftabs" role="tablist" aria-label="Choose a flavour">
+      <button class="ftab" role="tab" aria-selected="true" data-f="0">Pistachio</button>
+      <button class="ftab" role="tab" aria-selected="false" data-f="1">Orange + Fig</button>
+      <button class="ftab" role="tab" aria-selected="false" data-f="2">Macadamia + Fig<small>SOON</small></button>
+    </div>
+    <div class="fgrid">
+      <div>
+        <div class="fname wild" id="fname">PISTACHIO</div>
+        <p class="fdesc" id="fdesc"></p>
+        <div class="pills" id="fpills"></div>
+      </div>
+      <div class="fbar" id="fbar">
+        <div class="flipwrap">
+        <div class="orbit" id="orbit" aria-hidden="true"></div>
+        <div class="flip" id="flip" aria-label="Drag to spin the bar and see the ingredients">
+          <div class="card3d" id="card3d">
+            <div class="face front"><div class="barbox"><div class="bar" data-bar="pistachio" id="fbarEl"></div></div></div>
+            <div class="face back"><div class="barbox"><div class="bar" id="fbackEl"></div></div></div>
+          </div>
+        </div>
+        </div>
+        <button class="turn" id="turn" type="button"><span class="ic">↻</span> <span id="turnTxt">Turn it over</span></button>
+        <div class="hint">DRAG TO SPIN · SEE WHAT'S INSIDE</div>
+      </div>
+      <div class="fside">
+        <h4>WHAT MAKES IT WILD</h4>
+        <div class="keys" id="fkeys"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat rv"><b style="color:var(--lime)"><span data-count="8">0</span>G</b><span>PLANT-POWERED PROTEIN</span></div>
+  <div class="stat rv d1"><b style="color:var(--yellow)"><span data-count="4.5" data-dec="1">0</span>★</b><span>HEALTH STAR RATING</span></div>
+  <div class="stat rv d2"><b style="color:var(--pink)"><span data-count="0">0</span></b><span>ARTIFICIAL FLAVOURS OR COLOURS</span></div>
+  <div class="stat rv d3"><b style="color:var(--orange)"><span data-count="50">0</span>G</b><span>OF CHEWY GOODNESS</span></div>
+</div>
+
+<!-- FORMULA -->
+<section class="sec light" id="ingredients">
+  <div class="wrap">
+    <div class="kicker rv">OUR INGREDIENTS</div>
+    <h2 class="h2 rv">Naked base <span style="color:var(--tang)">+</span><br>wild flavour <span style="color:var(--tang)">=</span> <span class="wild">BLISS</span></h2>
+    <p class="intro rv">Every bar starts with the same honest, chewy base. Then we add the wild bit. Ingredients you can see, say and trust.</p>
+    <div class="formula" id="formula">
+      <div class="base">
+        <div class="ing" style="--i:0;background:var(--amber)" data-ing="date" data-lbl="DATES"></div>
+        <div class="ing" style="--i:1;background:var(--red)" data-ing="cacao" data-lbl="CACAO"></div>
+        <div class="ing" style="--i:2;background:var(--chart)" data-ing="pea" data-lbl="PEA PROTEIN"></div>
+        <div class="ing" style="--i:3;background:var(--yellow)" data-ing="drop" data-lbl="RICE MALT"></div>
+        <div class="ing" style="--i:4;background:var(--blue)" data-ing="seeds" data-lbl="CHIA"></div>
+        <div class="ing" style="--i:5;background:var(--pink)" data-ing="sesame" data-lbl="SESAME"></div>
+        <div class="ing" style="--i:6;background:var(--green)" data-ing="pepita" data-lbl="PEPITAS"></div>
+        <div class="ing" style="--i:7;background:var(--plum);color:var(--cream)" data-lbl="+ CA"></div>
+      </div>
+      <div class="op">+</div>
+      <div class="mix">
+        <div class="ing" style="--i:8;background:var(--lime)" data-ing="pistachio" data-lbl="PISTACHIO"></div>
+        <div class="ing" style="--i:9;background:var(--orange)" data-ing="orange" data-lbl="ORANGE + FIG"></div>
+      </div>
+      <div class="op">=</div>
+      <div class="eq"><div class="barbox"><div class="bar" data-bar="orange"></div></div></div>
+    </div>
+
+    <div class="inout">
+      <div class="col yes rv">
+        <h3>What's in</h3>
+        <ul><li><i>+</i>Real dates</li><li><i>+</i>Pistachios</li><li><i>+</i>Orange + fig</li><li><i>+</i>Chia + sesame</li><li><i>+</i>Pumpkin seeds</li><li><i>+</i>Pea protein</li><li><i>+</i>Cacao</li><li><i>+</i>Added calcium</li></ul>
+      </div>
+      <div class="col no rv d1">
+        <h3>What's not</h3>
+        <ul><li><i>×</i>Artificial flavours</li><li><i>×</i>Artificial colours</li><li><i>×</i>Animal products</li><li><i>×</i>Plastic-forever wrappers</li></ul>
+        <p class="fine">Contains tree nuts and sesame. Always check the pack for full ingredients and allergens.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="wrap">
+    <div class="kicker">OUR STORY</div>
+    <div class="fill" id="fill">Chews wisely, snackers. We believe <span class="hl">health is wealth.</span> Feeling just OK isn't good enough. Nature's riches hold the key, so we keep it <span class="hl2">naked, wild and raw.</span> <span class="hl3">Naked, natural and yummy!</span></div>
+    <div class="cols">
+      <p class="rv">"Naked" is our way of saying <b>unprocessed and un-messed-about-with</b>. Real fruit, nuts and seeds, as nature intended, with just the right helping of plant protein and calcium.</p>
+      <div class="rv d1">
+        <p>Wildly yummy combos, wrapped in packaging that's kind to the planet, bringing satisfying sunshine to tummies everywhere.</p>
+        <div class="sign"><div class="mini"><b>NN</b><small>EST. 2022</small></div><div style="font:400 20px/1.2 var(--sub);letter-spacing:.14em">THE NAKED NATURE<br>FAMILY</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPOST -->
+<section class="sec compost">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kicker" style="color:var(--yellow)">WRAPPED KINDLY</div>
+      <h2 class="h2">Eat the bar.<br><span>Compost</span> the wrap.</h2>
+      <p class="intro">Our flow wrap is designed to be home compostable, so the snack that's good for you is kinder to the planet too.</p>
+    </div>
+    <div class="cycle rv d1">
+      <div class="ring"></div>
+      <div class="step c1"><b>1</b>CHEW</div>
+      <div class="step c2"><b>2</b>COMPOST</div>
+      <div class="step c3"><b>3</b>GROW</div>
+      <div class="mid" data-ing="leaf"></div>
+    </div>
+  </div>
+</section>
+
+<!-- BUILD A BOX -->
+<section class="sec" id="box">
+  <div class="wrap">
+    <div class="kicker rv">BUILD YOUR BOX</div>
+    <h2 class="h2 rv">Mix it. <span class="wild">MATCH IT.</span> Chew it.</h2>
+    <p class="intro rv">Fill a box of 12 with your favourite flavours. Online shop opening soon.</p>
+    <div class="box">
+      <div class="crate rv">
+        <div class="lid"><b>NAKED NATURE</b><span id="cnt">0 / 12</span></div>
+        <div class="slots" id="slots"></div>
+        <div class="meter"><i id="meter"></i></div>
+      </div>
+      <div class="pick rv d1">
+        <div class="prow" data-p="0"><div class="sw" style="background:var(--chart)" data-ing="pistachio"></div><div class="nm"><b>Pistachio</b><span>+ cacao · 50g</span></div><div class="step-ctl"><button aria-label="Remove Pistachio">−</button><output>0</output><button aria-label="Add Pistachio">+</button></div></div>
+        <div class="prow" data-p="1"><div class="sw" style="background:var(--orange)" data-ing="orange"></div><div class="nm"><b>Orange + Fig</b><span>+ cacao · 50g</span></div><div class="step-ctl"><button aria-label="Remove Orange and Fig">−</button><output>0</output><button aria-label="Add Orange and Fig">+</button></div></div>
+        <div class="prow soon"><div class="sw" style="background:#d8c7a6" data-ing="mac"></div><div class="nm"><b>Macadamia + Fig</b><span>Coming soon</span></div></div>
+        <div class="boxcta">
+          <button class="btn" id="mix" type="button">Surprise me</button>
+          <a class="btn ghost" href="#next" id="boxgo">Notify me at launch</a>
+        </div>
+        <div class="boxmsg" id="boxmsg">PICK 12 BARS TO FILL YOUR BOX</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL WALL -->
+<section class="sec light" style="padding-top:110px">
+  <div class="wrap">
+    <div class="kicker rv">#IMCHEWSYBYNATURE</div>
+    <h2 class="h2 rv">Fun by <span class="wild">NATURE</span></h2>
+    <div class="wall">
+      <div class="tile big rv" style="background:var(--orange)"><div class="h">THE TEE</div><div class="tee"><div class="wild">CHEWSY</div><small>BY NATURE</small></div></div>
+      <div class="tile rv d1" style="background:var(--yellow)"><div class="h">MOOD</div><div class="t">I'M<br>NUTTY</div><svg class="deco" data-ing="pistachio"></svg></div>
+      <div class="tile rv d2" style="background:var(--pink)"><div class="h">FLAVOUR</div><div class="t">+FIG</div><svg class="deco" data-ing="fig"></svg></div>
+      <div class="tile rv d1" style="background:var(--blue)"><div class="h">THE BASE</div><div class="t">FRUIT+<br>NUTS+<br>SEEDS</div></div>
+      <div class="tile rv d2" style="background:var(--lime)"><div class="h">SNACK O'CLOCK</div><div class="t">CHEWS<br>WISELY</div><svg class="deco" data-ing="leaf"></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- UP NEXT -->
+<section class="sec next" id="next">
+  <div class="wrap">
+    <div class="rv">
+      <div class="soonbadge">COMING SOON</div>
+      <div class="big">MACADAMIA<br><span class="wild">+ FIG</span></div>
+      <p style="font-size:20px;margin-top:24px;max-width:26em">Buttery Aussie macadamias meet sweet, jammy fig. Our next wild flavour is on its way. Be first to taste it.</p>
+      <form class="signup" id="signup">
+        <input type="email" required placeholder="Your email" aria-label="Your email">
+        <button class="btn" type="submit">Tell me first</button>
+      </form>
+      <div class="note">Prototype: this form doesn't send anything yet.</div>
+      <div class="ok">You're on the list. Get ready to chew!</div>
+    </div>
+    <div class="nextart rv d1" aria-hidden="true">
+      <div class="float" style="width:220px;height:220px;top:6%;left:10%" data-ing="mac"></div>
+      <div class="float" style="width:150px;height:150px;top:2%;right:6%" data-ing="mac"></div>
+      <div class="float" style="width:230px;height:230px;bottom:2%;right:14%" data-ing="fig"></div>
+      <div class="float" style="width:80px;height:80px;bottom:16%;left:4%" data-ing="leaf"></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHOLESALE -->
+<section class="sec ws" id="wholesale">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kicker">WHOLESALE</div>
+      <h2 class="h2">Stock the<br><span class="wild">WILD</span> stuff</h2>
+      <p class="intro">Packs that jump off the shelf, an ingredient list customers love, and a brand that's fun by nature.</p>
+      <div class="who"><span style="background:var(--yellow)">CAFÉS</span><span style="background:var(--lime)">GYMS</span><span style="background:var(--pink)">GROCERS</span><span style="background:var(--blue)">OFFICES</span><span style="background:var(--orange)">CANTEENS</span><span style="background:var(--chart)">SERVOS</span></div>
+      <div class="perks">
+        <div><i style="background:var(--yellow)">12</i>Display-ready boxes of 12 × 50g</div>
+        <div><i style="background:var(--lime)">★</i>4.5 Health Star Rating on pack</div>
+        <div><i style="background:var(--pink)">♻</i>Home compostable flow wrap</div>
+      </div>
+    </div>
+    <form class="boxf rv d1" id="wsform">
+      <div class="two"><div><label>YOUR NAME</label><input required></div><div><label>BUSINESS NAME</label><input required></div></div>
+      <div class="two"><div><label>EMAIL</label><input type="email" required></div><div><label>TYPE OF BUSINESS</label><select><option>Café</option><option>Gym</option><option>Grocer</option><option>Office</option><option>Other</option></select></div></div>
+      <div><label>MESSAGE</label><textarea placeholder="Which flavours, and roughly how many boxes?"></textarea></div>
+      <button class="btn lime" type="submit" style="justify-self:start">Send enquiry <span class="arr">→</span></button>
+      <div class="note">Prototype: this form doesn't send anything yet.</div>
+      <div class="ok" style="color:var(--lime)">Thanks! We'll be in touch.</div>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec light" id="faq">
+  <div class="wrap">
+    <div style="text-align:center"><div class="kicker rv">GOOD QUESTIONS</div><h2 class="h2 rv">Ask us <span class="wild">ANYTHING</span></h2></div>
+    <div class="faq">
+      <details class="rv"><summary>Are Naked Nature bars vegan?<i>+</i></summary><p>Yes. Our bars are vegan friendly, with plant protein from peas instead of dairy or whey.</p></details>
+      <details class="rv"><summary>How much protein is in a bar?<i>+</i></summary><p>Each 50g bar has 8g of protein, from pea protein, nuts and seeds.</p></details>
+      <details class="rv"><summary>Is there anything artificial?<i>+</i></summary><p>No artificial flavours and no artificial colours. The colour is on the wrapper, not in the bar.</p></details>
+      <details class="rv"><summary>What about allergens?<i>+</i></summary><p>Our bars contain tree nuts and sesame. Please always check the pack for the full ingredient list and allergen information.</p></details>
+      <details class="rv"><summary>Can I really compost the wrapper?<i>+</i></summary><p>Our flow wrap is designed to be home compostable. Pop it in your home compost and let nature do its thing.</p></details>
+      <details class="rv"><summary>Can my café or gym stock it?<i>+</i></summary><p>Absolutely. Send us a wholesale enquiry and we'll get back to you with pricing and delivery details.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ftop">
+      <div>
+        <div class="logo" style="margin-bottom:18px"><b>NAKED NATURE<sup>®</sup></b><small>WILD FLAVOURS</small></div>
+        <p style="opacity:.75;max-width:22em">Fruit + nuts + seeds chewy bars. Wild flavours, naked ingredients.</p>
+      </div>
+      <div><h5>EXPLORE</h5><a href="#flavours">Flavours</a><a href="#ingredients">Ingredients</a><a href="#story">Our story</a><a href="#box">Build a box</a></div>
+      <div><h5>BUSINESS</h5><a href="#wholesale">Wholesale</a><a href="#faq">FAQ</a><a href="#next">Coming soon</a></div>
+    </div>
+    <div class="mega wild">NAKED NATURE</div>
+    <div class="legal"><span>© Naked Nature. All rights reserved.</span><span>nakednature.com.au · Prototype preview</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var COLS=['#2DB34A','#C6D92E','#F06EA9','#E85650','#F26A21','#FFDD00','#F7941D','#4684C5','#009B5E','#812990'];
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function wild(el,seedOverride,avoid){
+    var t=el.textContent,i=0,h='',seed=seedOverride!=null?seedOverride:t.length*7;
+    var pal=avoid?COLS.filter(function(c){return avoid.indexOf(c)<0}):COLS;
+    t.split(' ').forEach(function(word,wi){
+      if(wi)h+=' ';
+      h+='<b class="wd">';
+      for(var k=0;k<word.length;k++){var ch=word[k];
+        var c=pal[(seed+i*3)%pal.length],r=((i*37+seed)%9)-4,y=((i*13)%5)-2;
+        h+='<span style="color:'+c+';--r:'+r+'deg;--y:'+y+'px;--i:'+i+'">'+(ch==='<'?'&lt;':ch)+'</span>';i++}
+      h+='</b>';
+    });
+    el.innerHTML=h;
+  }
+  document.querySelectorAll('.wild').forEach(function(el){wild(el)});
+
+  /* ---------- ingredient illustrations ---------- */
+  var ING={
+    orange:'<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#F26A21"/><circle cx="50" cy="50" r="39" fill="#FFB347"/><g stroke="#FFE3B0" stroke-width="3" stroke-linecap="round">'+[0,45,90,135].map(function(a){return '<line x1="50" y1="50" x2="'+(50+38*Math.cos(a*Math.PI/180))+'" y2="'+(50+38*Math.sin(a*Math.PI/180))+'"/><line x1="50" y1="50" x2="'+(50-38*Math.cos(a*Math.PI/180))+'" y2="'+(50-38*Math.sin(a*Math.PI/180))+'"/>'}).join('')+'</g><circle cx="50" cy="50" r="6" fill="#FFE3B0"/></svg>',
+    pistachio:'<svg viewBox="0 0 100 100"><path d="M50 8c22 0 36 20 36 44S70 92 50 92 14 76 14 52 28 8 50 8z" fill="#EAD7B5"/><path d="M50 8c22 0 36 20 36 44S70 92 50 92" fill="#D9C094"/><path d="M50 22c13 0 22 14 22 30S63 80 50 80 28 68 28 52s9-30 22-30z" fill="#95C940"/><path d="M42 34c6-4 14-3 18 2" stroke="#C6D92E" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M50 22c-6 18-6 40 0 58" stroke="#6FA02B" stroke-width="2" fill="none"/></svg>',
+    fig:'<svg viewBox="0 0 100 100"><path d="M50 6c4 0 6 4 6 8 18 8 32 28 32 46 0 20-17 34-38 34S12 80 12 60c0-18 14-38 32-46 0-4 2-8 6-8z" fill="#812990"/><path d="M50 24c14 6 26 22 26 36 0 14-12 24-26 24S24 74 24 60c0-14 12-30 26-36z" fill="#F06EA9"/><path d="M50 34c9 5 16 15 16 25 0 9-7 16-16 16s-16-7-16-16c0-10 7-20 16-25z" fill="#E85650"/>'+Array.from({length:14}).map(function(_,i){var a=i*0.9,r=6+(i%3)*4;return '<ellipse cx="'+(50+r*Math.cos(a)).toFixed(1)+'" cy="'+(60+r*Math.sin(a)).toFixed(1)+'" rx="1.6" ry="2.6" fill="#FFDD00" transform="rotate('+(i*25)+' '+(50+r*Math.cos(a)).toFixed(1)+' '+(60+r*Math.sin(a)).toFixed(1)+')"/>'}).join('')+'<path d="M50 6c2-4 8-6 12-4" stroke="#2DB34A" stroke-width="4" fill="none" stroke-linecap="round"/></svg>',
+    date:'<svg viewBox="0 0 100 100"><ellipse cx="50" cy="50" rx="24" ry="42" transform="rotate(28 50 50)" fill="#8B3A1E"/><ellipse cx="50" cy="50" rx="24" ry="42" transform="rotate(28 50 50)" fill="none" stroke="#5E220F" stroke-width="3"/><path d="M40 22c-8 14-10 30-4 48" stroke="#B5582E" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M58 30c4 10 4 24-2 36" stroke="#6B2A12" stroke-width="2" fill="none"/></svg>',
+    leaf:'<svg viewBox="0 0 100 100"><path d="M14 86C14 40 44 12 90 10c0 46-30 76-76 76z" fill="#2DB34A"/><path d="M14 86C38 62 58 40 80 20" stroke="#C6D92E" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M34 64l-4-18M48 50l-2-18M60 38l2-14M42 58l18 2M54 46l16 0" stroke="#C6D92E" stroke-width="3" stroke-linecap="round"/></svg>',
+    seeds:'<svg viewBox="0 0 100 100">'+Array.from({length:22}).map(function(_,i){var a=i*2.4,r=8+i*1.7;return '<ellipse cx="'+(50+r*Math.cos(a)).toFixed(1)+'" cy="'+(50+r*Math.sin(a)).toFixed(1)+'" rx="4" ry="5.5" fill="'+(i%3?'#2a151c':'#EEE0C8')+'" transform="rotate('+(i*40)+' '+(50+r*Math.cos(a)).toFixed(1)+' '+(50+r*Math.sin(a)).toFixed(1)+')"/>'}).join('')+'</svg>',
+    sesame:'<svg viewBox="0 0 100 100">'+Array.from({length:16}).map(function(_,i){var a=i*2.4,r=6+i*2.2;return '<path d="M0-8C5-4 5 4 0 8-5 4-5-4 0-8z" fill="#FFF6E0" stroke="#C9B48A" stroke-width="1" transform="translate('+(50+r*Math.cos(a)).toFixed(1)+' '+(50+r*Math.sin(a)).toFixed(1)+') rotate('+(i*37)+')"/>'}).join('')+'</svg>',
+    pepita:'<svg viewBox="0 0 100 100">'+[[34,38,-20],[62,36,25],[48,64,5]].map(function(p){return '<path d="M0-22C14-14 14 14 0 22-14 14-14-14 0-22z" fill="#5E8A2B" stroke="#C6D92E" stroke-width="3" transform="translate('+p[0]+' '+p[1]+') rotate('+p[2]+')"/>'}).join('')+'</svg>',
+    cacao:'<svg viewBox="0 0 100 100"><path d="M20 30l30-16 30 16v40L50 86 20 70z" fill="#5A2A1A"/><path d="M20 30l30 16 30-16" fill="none" stroke="#7A3D26" stroke-width="4"/><path d="M50 46v40" stroke="#3E1B10" stroke-width="4"/></svg>',
+    pea:'<svg viewBox="0 0 100 100"><path d="M10 60C24 28 76 28 90 60 76 80 24 80 10 60z" fill="#2DB34A"/><circle cx="32" cy="58" r="10" fill="#95C940"/><circle cx="52" cy="56" r="11" fill="#95C940"/><circle cx="72" cy="58" r="9" fill="#95C940"/></svg>',
+    drop:'<svg viewBox="0 0 100 100"><path d="M50 10C62 34 78 48 78 66a28 28 0 01-56 0c0-18 16-32 28-56z" fill="#F7941D"/><path d="M38 60c0 10 6 16 14 18" stroke="#FFE3B0" stroke-width="5" fill="none" stroke-linecap="round"/></svg>',
+    mac:'<svg viewBox="0 0 100 100"><circle cx="50" cy="52" r="40" fill="#8B5A2B"/><path d="M50 12a40 40 0 010 80" fill="#6E4420"/><circle cx="56" cy="50" r="26" fill="#F3E2BE"/><circle cx="50" cy="44" r="8" fill="#FFF6E0" opacity=".8"/></svg>'
+  };
+  document.querySelectorAll('[data-ing]').forEach(function(el){
+    var svg=ING[el.dataset.ing];if(!svg)return;
+    if(el.tagName.toLowerCase()==='svg'){el.outerHTML=svg.replace('<svg ','<svg class="deco" ');return}
+    el.insertAdjacentHTML('afterbegin',svg);
+  });
+  document.querySelectorAll('.ing[data-lbl]').forEach(function(el){el.insertAdjacentHTML('beforeend','<span>'+el.dataset.lbl+'</span>')});
+
+  /* ---------- product wrapper ---------- */
+  var BARS={
+    pistachio:{top:'#C6D92E',lines:['PiST','ACH','iO'],acc:'#C6D92E',o:0},
+    orange:{top:'#F26C29',lines:['ORA','NGE','+FiG'],acc:'#F26C29',o:5},
+    mac:{top:'#D8C7A6',lines:['MACA','DAMIA','+FiG'],acc:'#EEE0C8',o:2}
+  };
+  var uid=0;
+  function zig(y,dir,W,n){var pts=[],s=W/n;for(var i=0;i<=n;i++)pts.push([(i*s).toFixed(1),(y+(i%2?dir*6:0)).toFixed(1)]);return pts}
+  function shape(b){
+    var W=170,H=440,n=20,id='w'+(uid++);
+    var t=zig(8,-1,W,n),bt=zig(H-8,1,W,n).reverse();
+    var d='M'+t.map(function(p){return p.join(',')}).join(' L')+' L'+bt.map(function(p){return p.join(',')}).join(' L')+' Z';
+    var crimp='';for(var i=0;i<9;i++){crimp+='<rect x="'+(8+i*19)+'" y="'+(H-46)+'" width="2" height="40" fill="rgba(255,255,255,.06)"/><rect x="'+(8+i*19)+'" y="4" width="2" height="24" fill="rgba(0,0,0,.13)"/>'}
+    return '<svg class="shape" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none"><defs><clipPath id="c'+id+'"><path d="'+d+'"/></clipPath>'+
+      '<linearGradient id="s'+id+'" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".38"/><stop offset=".16" stop-color="#fff" stop-opacity=".2"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".82" stop-color="#000" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".42"/></linearGradient></defs>'+
+      '<g clip-path="url(#c'+id+')"><rect width="'+W+'" height="'+H+'" fill="#2a151c"/><rect width="'+W+'" height="120" fill="'+b.top+'"/>'+
+      '<path d="M0,120 Q'+W/2+',128 '+W+',120 L'+W+',125 Q'+W/2+',133 0,125Z" fill="rgba(0,0,0,.25)"/>'+crimp+
+      '<rect width="'+W+'" height="'+H+'" fill="url(#s'+id+')"/></g></svg>';
+  }
+  function letters(line,o){var h='';for(var k=0;k<line.length;k++)h+='<span style="color:'+COLS[(o+k*3)%COLS.length]+'">'+line[k]+'</span>';return h}
+  function drawBar(el,key){
+    var b=BARS[key];el.dataset.bar=key;
+    var fl=b.lines.map(function(l,i){var fs=l.length>4?' style="font-size:44px"':'';return '<div'+fs+'>'+letters(l,i*4+b.o)+'</div>'}).join('');
+    el.innerHTML=shape(b)+'<div class="in"><div class="hsr"><b>4.5</b><small>HEALTH STAR</small></div>'+
+      '<div class="bn">NAKED NATURE<small>WILD FLAVOURS</small></div><div class="cac">CACAO</div><div class="fl">'+fl+'</div>'+
+      '<div class="tag">FRUIT<span style="color:'+b.acc+'">+</span>NUTS<span style="color:'+b.acc+'">+</span>SEEDS</div><div class="cb">CHEWY BAR</div>'+
+      '<ul style="color:'+b.acc+'"><li>8G OF PROTEIN</li><li>NO ARTIFICIAL FLAVOURS</li><li>NO ARTIFICIAL COLOURS</li><li>VEGAN FRIENDLY</li></ul><div class="g">50g ℮</div></div>';
+  }
+  document.querySelectorAll('.bar[data-bar]').forEach(function(el){drawBar(el,el.dataset.bar)});
+
+  /* back of pack */
+  var BASE=['Dates','Pea protein','Rice malt','Chia seeds','Pepitas','Sesame seeds','Cacao','Calcium'];
+  var BACK={
+    pistachio:{star:['Pistachios'],allergen:'CONTAINS TREE NUTS (PISTACHIO) + SESAME'},
+    orange:{star:['Orange','Figs'],allergen:'CONTAINS SESAME · SEE PACK FOR FULL ALLERGENS'},
+    mac:{star:['Macadamias','Figs'],allergen:'CONTAINS TREE NUTS (MACADAMIA) + SESAME'}
+  };
+  function drawBack(el,key){
+    var b=BARS[key],k=BACK[key],items=[BASE[0]].concat(k.star,BASE.slice(1)),n=0;
+    el.className='bar back';
+    el.innerHTML=shape(b)+'<div class="in">'+
+      '<div class="bk-top">WHAT\'S INSIDE<small>THE NAKED TRUTH</small></div><div class="bk-nn">NN</div>'+
+      '<div class="bk-h">INGREDIENTS</div><ul class="bk-list">'+
+      items.map(function(t){var s=k.star.indexOf(t)>=0;return '<li class="'+(s?'star':'')+'" style="--k:'+(n++)+(s?';color:'+b.acc:'')+'"><i style="background:'+COLS[(n*3+b.o)%COLS.length]+'"></i>'+t.toUpperCase()+(s?' ★':'')+'</li>'}).join('')+
+      '</ul><div class="bk-row"><div class="bk-pro" style="background:'+b.acc+'">8G<small>PROTEIN</small></div>'+
+      '<div class="bk-meta">PER 50G BAR<br>VEGAN FRIENDLY<br>NO ARTIFICIAL FLAVOURS<br>OR COLOURS<br>HOME COMPOSTABLE WRAP</div></div>'+
+      '<div class="bk-meta" style="margin-top:8px;align-self:stretch;color:'+b.acc+'">'+k.allergen+'</div>'+
+      '<div class="bk-fine">Prototype: indicative ingredients. Final list from pack artwork.</div></div>';
+  }
+
+  /* ---------- hero word ---------- */
+  var words=['CHEWSY','NUTTY','WILD','NAKED','FRUITY'],wi=0,w=document.getElementById('word');
+  wild(w);
+  if(!reduce)setInterval(function(){wi=(wi+1)%words.length;w.textContent=words[wi];wild(w,wi*11)},2600);
+
+  /* ---------- hero tilt + parallax ---------- */
+  var stage=document.getElementById('stage'),tilt=document.getElementById('tilt'),floats=stage.querySelectorAll('.float');
+  if(!reduce&&matchMedia('(hover:hover)').matches){
+    window.addEventListener('mousemove',function(e){
+      var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+      tilt.style.transform='rotateY('+(x*14)+'deg) rotateX('+(-y*10)+'deg)';
+      floats.forEach(function(f){var d=+f.dataset.d;f.style.transform='translate('+(x*d*26)+'px,'+(y*d*26)+'px)'});
+    },{passive:true});
+  }
+
+  /* ---------- marquee ---------- */
+  var A=['8G OF PROTEIN','VEGAN FRIENDLY','NO ARTIFICIAL FLAVOURS','NO ARTIFICIAL COLOURS','4.5 HEALTH STAR RATING','HOME COMPOSTABLE WRAPPER'];
+  var B=["I'M CHEWSY BY NATURE","I'M NUTTY BY NATURE",'FRUIT + NUTS + SEEDS','WILD FLAVOURS','CHEWS WISELY, SNACKERS'];
+  function fillRow(id,arr){var s=arr.map(function(t){return '<span>'+t+'</span>'}).join('');document.getElementById(id).innerHTML=s+s+s+s}
+  fillRow('r1',A);fillRow('r2',B);
+
+  /* ---------- header ---------- */
+  var hdr=document.getElementById('hdr');
+  function onScroll(){hdr.classList.toggle('solid',scrollY>30)}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* ---------- flavour switcher ---------- */
+  var F=[
+    {key:'pistachio',name:'PISTACHIO',c:'#C6D92E',avoid:['#C6D92E','#2DB34A','#F7941D'],ghost:'PISTACHIO',desc:'Packed with chunks of real pistachio and a hit of cacao. Nutty, chewy, impossible to share.',pills:['+ CACAO','8G PROTEIN','VEGAN FRIENDLY','50G'],
+     keys:[['pistachio','Pistachio','Chunky, green and proudly nutty'],['cacao','Cacao','Rich, chocolatey depth'],['date','Dates','The naturally sweet, chewy heart']]},
+    {key:'orange',name:'ORANGE + FIG',c:'#F7894A',avoid:['#F26A21','#F7941D','#E85650','#F06EA9'],ghost:'ORANGE+FIG',desc:'Zesty orange meets jammy fig, wrapped up in cacao. Sunshine in a 50g bar.',pills:['+ CACAO','8G PROTEIN','VEGAN FRIENDLY','50G'],
+     keys:[['orange','Orange','Bright, zesty and sunny'],['fig','Fig','Jammy, sweet, a little bit fancy'],['cacao','Cacao','Ties it all together']]},
+    {key:'mac',name:'MACADAMIA + FIG',c:'#E3D2AE',avoid:['#C6D92E','#F7941D'],ghost:'MACADAMIA',desc:'Buttery Aussie macadamias with sweet fig. Our next wild flavour is nearly here.',pills:['COMING SOON','8G PROTEIN','VEGAN FRIENDLY'],
+     keys:[['mac','Macadamia','Buttery, creamy, Aussie'],['fig','Fig','Jammy and sweet'],['date','Dates','The chewy base you love']]}
+  ];
+  var sec=document.getElementById('flavours'),fbar=document.getElementById('fbar'),fbarEl=document.getElementById('fbarEl'),cur=0;
+  function setF(i,instant){
+    cur=i;var f=F[i];
+    sec.style.background=f.c;
+    document.querySelectorAll('.ftab').forEach(function(t,k){t.setAttribute('aria-selected',k===i)});
+    var apply=function(){
+      var n=document.getElementById('fname');n.textContent=f.name;wild(n,i*9,f.avoid.concat(['#FFDD00']));
+      document.getElementById('fghost').textContent=f.ghost;
+      document.getElementById('fdesc').textContent=f.desc;
+      document.getElementById('fpills').innerHTML=f.pills.map(function(p,k){return '<span class="pill'+(k?' o':'')+'">'+p+'</span>'}).join('');
+      document.getElementById('fkeys').innerHTML=f.keys.map(function(k){return '<div class="key">'+ING[k[0]]+'<div><b>'+k[1]+'</b><span>'+k[2]+'</span></div></div>'}).join('');
+      drawBar(fbarEl,f.key);
+      drawBack(document.getElementById('fbackEl'),f.key);
+      var IK={Pistachios:'pistachio',Orange:'orange',Figs:'fig',Macadamias:'mac',Dates:'date',Cacao:'cacao','Chia seeds':'seeds',Pepitas:'pepita','Pea protein':'pea','Sesame seeds':'sesame'};
+      var POS=[[-170,-235],[172,-205],[-178,-20],[178,10],[-168,205],[170,235]];
+      var star=BACK[f.key].star,list=star.concat(['Dates','Cacao','Pepitas','Chia seeds','Pea protein','Sesame seeds']).slice(0,6);
+      document.getElementById('orbit').innerHTML=list.map(function(t,k){var s=star.indexOf(t)>=0;
+        return '<div class="fi'+(s?' star':'')+'" style="--k:'+k+';--x:'+POS[k][0]+'px;--y:'+POS[k][1]+'px">'+ING[IK[t]]+'<span>'+t.toUpperCase()+'</span></div>'}).join('');
+      if(window.__resetFlip)window.__resetFlip();
+    };
+    if(instant||reduce){apply();return}
+    fbar.classList.add('swap');
+    setTimeout(function(){apply();fbar.classList.remove('swap')},320);
+  }
+  document.querySelectorAll('.ftab').forEach(function(t){t.addEventListener('click',function(){setF(+t.dataset.f)})});
+  setF(0,true);
+
+  /* ---------- spin the bar: front <-> back of pack ---------- */
+  var card=document.getElementById('card3d'),flip=document.getElementById('flip'),turnTxt=document.getElementById('turnTxt');
+  var ry=0,drag=false,sx0=0,base=0,moved=0;
+  function setRy(v,snap){
+    ry=v;card.style.setProperty('--ry',v+'deg');
+    if(snap){var back=Math.abs(Math.round(v/180))%2===1;fbar.classList.toggle('flipped',back);turnTxt.textContent=back?'Show the front':'Turn it over'}
+  }
+  window.__resetFlip=function(){setRy(0,true)};
+  flip.addEventListener('pointerdown',function(e){drag=true;moved=0;sx0=e.clientX;base=ry;card.classList.add('drag');try{flip.setPointerCapture(e.pointerId)}catch(_){}});
+  flip.addEventListener('pointermove',function(e){if(!drag)return;var dx=e.clientX-sx0;moved=Math.max(moved,Math.abs(dx));setRy(base+dx*.7)});
+  function end(){if(!drag)return;drag=false;card.classList.remove('drag');
+    if(moved<6){setRy(Math.round(base/180)*180+180,true)}else{setRy(Math.round(ry/180)*180,true)}}
+  flip.addEventListener('pointerup',end);flip.addEventListener('pointercancel',end);
+  document.getElementById('turn').addEventListener('click',function(){setRy(Math.round(ry/180)*180+180,true)});
+  // one-time wiggle so people know it spins
+  var wig=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!reduce){wig.disconnect();
+    setTimeout(function(){setRy(-38)},500);setTimeout(function(){setRy(0,true)},1200)}},{threshold:.6});
+  wig.observe(flip);
+
+  /* hero bars: tap/click = full 3D spin, then jump to that flavour's spin view */
+  stage.style.pointerEvents='auto';
+  stage.querySelectorAll('.b1 .barbox,.b2 .barbox').forEach(function(bx,i){
+    bx.style.cursor='pointer';bx.title='Tap to spin';
+    bx.addEventListener('click',function(){
+      if(bx.classList.contains('spin360'))return;
+      bx.classList.add('spin360');
+      setTimeout(function(){bx.classList.remove('spin360');setF(i);
+        document.getElementById('flavours').scrollIntoView({behavior:reduce?'auto':'smooth'});
+        setTimeout(function(){setRy(180,true)},reduce?0:900)},900);
+    });
+  });
+
+  /* ---------- count up ---------- */
+  function countUp(el){var to=+el.dataset.count,dec=+(el.dataset.dec||0),t0=null;
+    if(reduce||to===0){el.textContent=to.toFixed(dec);return}
+    function step(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1400),e=1-Math.pow(1-p,3);el.textContent=(to*e).toFixed(dec);if(p<1)requestAnimationFrame(step)}
+    requestAnimationFrame(step)}
+
+  /* ---------- reveal ---------- */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');
+    e.target.querySelectorAll&&e.target.querySelectorAll('[data-count]').forEach(countUp);io.unobserve(e.target)})},{threshold:.15});
+  document.querySelectorAll('.rv,#formula').forEach(function(el){io.observe(el)});
+
+  /* ---------- story scroll fill ---------- */
+  var fill=document.getElementById('fill');
+  (function split(node){Array.from(node.childNodes).forEach(function(n){
+    if(n.nodeType===3){var frag=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(function(p){if(!p)return;if(/^\s+$/.test(p)){frag.appendChild(document.createTextNode(p));return}
+      var s=document.createElement('span');s.className='w'+(node!==fill?' '+node.className:'');s.textContent=p;frag.appendChild(s)});node.replaceChild(frag,n)}
+    else if(n.nodeType===1){split(n)}})})(fill);
+  var ws=fill.querySelectorAll('.w');
+  function paint(){var r=fill.getBoundingClientRect(),vh=innerHeight;var p=(vh*.85-r.top)/(r.height+vh*.35);p=Math.max(0,Math.min(1,p));var n=Math.round(p*ws.length);
+    ws.forEach(function(s,i){s.classList.toggle('on',i<n)})}
+  if(reduce)ws.forEach(function(s){s.classList.add('on')});else{addEventListener('scroll',paint,{passive:true});paint()}
+
+  /* ---------- build a box ---------- */
+  var counts=[0,0],slots=document.getElementById('slots'),TOPS=['#C6D92E','#F26C29'],NAMES=['PIST','O+F'];
+  for(var s=0;s<12;s++)slots.insertAdjacentHTML('beforeend','<div class="slot"><i><b></b></i></div>');
+  function renderBox(){
+    var list=[];counts.forEach(function(c,k){for(var j=0;j<c;j++)list.push(k)});
+    slots.querySelectorAll('.slot').forEach(function(el,i){var k=list[i];el.classList.toggle('f',k!=null);
+      if(k!=null){el.querySelector('i').style.setProperty('--t',TOPS[k]);el.querySelector('b').textContent=NAMES[k]}});
+    var tot=list.length;document.getElementById('cnt').textContent=tot+' / 12';document.getElementById('meter').style.width=(tot/12*100)+'%';
+    document.querySelectorAll('.prow[data-p]').forEach(function(r){r.querySelector('output').textContent=counts[+r.dataset.p]});
+    document.getElementById('boxmsg').textContent=tot===12?'YOUR BOX IS READY! SHOP OPENS SOON.':(12-tot)+' MORE TO FILL YOUR BOX';
+  }
+  document.querySelectorAll('.prow[data-p]').forEach(function(r){var k=+r.dataset.p,b=r.querySelectorAll('button');
+    b[0].addEventListener('click',function(){if(counts[k]>0){counts[k]--;renderBox()}});
+    b[1].addEventListener('click',function(){if(counts[0]+counts[1]<12){counts[k]++;renderBox()}});
+  });
+  document.getElementById('mix').addEventListener('click',function(){var a=Math.floor(Math.random()*13);counts=[a,12-a];renderBox()});
+  renderBox();
+
+  /* ---------- forms (prototype) ---------- */
+  [['signup','.ok'],['wsform','.ok']].forEach(function(f){var el=document.getElementById(f[0]);el.addEventListener('submit',function(e){e.preventDefault();
+    var ok=el.querySelector(f[1])||el.parentNode.querySelector(f[1]);ok.style.display='block';el.reset()})});
+})();
+</script>
+</body>
+</html>

@@ -1017,35 +1017,13 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
     gh.fillStyle='rgb(70,70,70)';gh.fillRect(0,0,W,H);gh.globalCompositeOperation='lighter';
     for(q=0;q<760;q++){var x1=R(0,W),y1=R(0,H),r1=R(8,46),hg=gh.createRadialGradient(x1,y1,0,x1,y1,r1);hg.addColorStop(0,'rgba(255,255,255,'+R(.05,.16).toFixed(3)+')');hg.addColorStop(1,'rgba(255,255,255,0)');gh.fillStyle=hg;gh.fillRect(x1-r1,y1-r1,r1*2,r1*2)}
     function hdome(p,x,y,r,amt){var hg2=gh.createRadialGradient(x-r*.2,y-r*.2,0,x,y,r*1.15);hg2.addColorStop(0,'rgba(255,255,255,'+amt+')');hg2.addColorStop(.7,'rgba(255,255,255,'+(amt*.6).toFixed(3)+')');hg2.addColorStop(1,'rgba(255,255,255,.04)');gh.fillStyle=hg2;path(gh,p);gh.fill()}
-    // flavour pieces
-    var P={pistachio:[['#86b53a','#4a7417','#c6e07a',.55],['#76a62a','#3f6612','#b2d65e',.3],['#bccc4c','#7d8a22','#e6ec98',.15]],
-           orange:[['#ff9c34','#cf540c','#ffd393',.5],['#7c3d5e','#4a1d33','#b57696',.5]],
-           mac:[['#f4e5c2','#cbb083','#fffaea',1]]}[key];
-    for(q=0;q<170;q++){var pick=rnd(),c=P[0];for(var t2=0,acc=0;t2<P.length;t2++){acc+=P[t2][3];if(pick<=acc){c=P[t2];break}}
-      var px=R(12,W-12),py=R(12,H-12),pr=(q<42?R(9,24):R(2.5,7))*S,pp=blobPts(px,py,pr,10,.3,R(.95,1.3),R(.7,.95));
-      ga.save();ga.shadowColor='rgba(25,10,3,.7)';ga.shadowBlur=pr*.45;ga.shadowOffsetY=pr*.15;path(ga,pp);
-      var gr=ga.createRadialGradient(px-pr*.35,py-pr*.4,pr*.1,px,py,pr*1.25);gr.addColorStop(0,c[2]);gr.addColorStop(.5,c[0]);gr.addColorStop(1,c[1]);ga.fillStyle=gr;ga.fill();ga.restore();
-      ga.save();path(ga,pp);ga.clip();
-      if(key==='pistachio'&&rnd()<.6){ga.globalAlpha=.6;ga.fillStyle='#6e3a4f';ga.beginPath();ga.ellipse(px+pr*R(-.9,.9),py+pr*R(.4,1),pr*.9,pr*.32,R(0,3),0,7);ga.fill()}
-      if(c[0]==='#7c3d5e'){ga.fillStyle='rgba(240,215,160,.75)';for(var z=0;z<10;z++){ga.beginPath();ga.arc(px+R(-pr,pr)*.6,py+R(-pr,pr)*.6,1.4,0,7);ga.fill()}}
-      if(c[0]==='#ff9c34'){ga.globalAlpha=.35;ga.strokeStyle='#fff3c0';ga.lineWidth=1.2;for(z=0;z<4;z++){ga.beginPath();ga.moveTo(px,py);ga.lineTo(px+R(-pr,pr),py+R(-pr,pr));ga.stroke()}}
-      var nsp=Math.max(6,pr*3|0);for(z=0;z<nsp;z++){ga.globalAlpha=R(.25,.55);ga.fillStyle=[c[1],c[2],'#2f4a0c','#f4f7c8'][z%4];ga.beginPath();ga.arc(px+R(-pr,pr),py+R(-pr,pr)*.8,R(.6,pr>12?3.2:1.6),0,7);ga.fill()}
-      if(pr>14){ga.globalAlpha=.45;ga.strokeStyle='rgba(40,50,10,.8)';ga.lineWidth=1;for(z=0;z<2;z++){ga.beginPath();var sx0=px+R(-pr,pr)*.6,sy0=py+R(-pr,pr)*.5;ga.moveTo(sx0,sy0);ga.lineTo(sx0+R(-pr,pr)*.7,sy0+R(-pr,pr)*.5);ga.stroke()}}
-      ga.restore();
-      gh.save();path(gh,pp);gh.clip();for(z=0;z<Math.max(4,pr|0);z++){gh.fillStyle=z%2?'rgba(255,255,255,.07)':'rgba(0,0,0,.06)';gh.beginPath();gh.arc(px+R(-pr,pr),py+R(-pr,pr),R(.6,pr*.16),0,7);gh.fill()}gh.restore();
-      hdome(pp,px,py,pr,q<42?.55:.4);
-    }
-    // pepitas
-    for(q=0;q<18;q++){var x2=R(12,W-12),y2=R(12,H-12),a2=R(0,6.3);ga.save();ga.translate(x2,y2);ga.rotate(a2);ga.shadowColor='rgba(0,0,0,.6)';ga.shadowBlur=5;ga.shadowOffsetY=2;
-      var pg=ga.createLinearGradient(-11,0,11,0);pg.addColorStop(0,'#3c571d');pg.addColorStop(.5,'#83a03e');pg.addColorStop(1,'#37501a');ga.fillStyle=pg;ga.beginPath();ga.ellipse(0,0,12,6,0,0,7);ga.fill();ga.restore();
-      gh.save();gh.translate(x2,y2);gh.rotate(a2);gh.fillStyle='rgba(255,255,255,.35)';gh.beginPath();gh.ellipse(0,0,12,6,0,0,7);gh.fill();gh.restore()}
-    // sesame
-    for(q=0;q<120;q++){var x3=R(4,W-4),y3=R(4,H-4),a3=R(0,6.3);ga.save();ga.translate(x3,y3);ga.rotate(a3);ga.fillStyle='rgba(0,0,0,.35)';ga.beginPath();ga.ellipse(1,1.2,4.4,2.6,0,0,7);ga.fill();
-      ga.fillStyle='#f2e0b6';ga.beginPath();ga.moveTo(-4.6,0);ga.quadraticCurveTo(0,-3.3,4.4,0);ga.quadraticCurveTo(0,3.1,-4.6,0);ga.fill();ga.restore();
-      gh.save();gh.translate(x3,y3);gh.rotate(a3);gh.fillStyle='rgba(255,255,255,.22)';gh.beginPath();gh.ellipse(0,0,4.4,2.8,0,0,7);gh.fill();gh.restore()}
-    // chia + cacao nibs
-    for(q=0;q<230;q++){ga.fillStyle=q%3?'#1a1310':'#5b5048';ga.beginPath();ga.ellipse(R(0,W),R(0,H),2,1.5,R(0,3),0,7);ga.fill()}
-    for(q=0;q<55;q++){var x4=R(6,W-6),y4=R(6,H-6),np=blobPts(x4,y4,R(4,8),6,.4,1,1);ga.save();ga.shadowColor='rgba(0,0,0,.6)';ga.shadowBlur=3;path(ga,np);ga.fillStyle='#22100a';ga.fill();ga.restore();hdome(np,x4,y4,6,.3)}
+    // same-colour chewy lumps: pressed fruit + nut paste, all one natural brown
+    for(q=0;q<260;q++){var lx=R(6,W-6),ly=R(6,H-6),lr=R(5,16)*S,lp=blobPts(lx,ly,lr,9,.35,R(.9,1.3),R(.7,1));
+      ga.save();ga.globalAlpha=R(.18,.38);ga.fillStyle=q%3?'#6a3a1e':'#4a2410';path(ga,lp);ga.fill();ga.restore();
+      hdome(lp,lx,ly,lr,R(.18,.34))}
+    // fine pressed grain on top
+    for(q=0;q<900;q++){ga.globalAlpha=R(.15,.35);ga.fillStyle=q%2?'#7a4628':'#3a1a0b';ga.beginPath();ga.ellipse(R(0,W),R(0,H),R(.8,2.2),R(.6,1.6),R(0,3),0,7);ga.fill()}
+    ga.globalAlpha=1;
     gh.globalCompositeOperation='source-over';
     // soft-shadow helper: blurred height
     var cb=mk(),gb=cb.getContext('2d'),hasF='filter' in gb;if(hasF){gb.filter='blur(7px)';gb.drawImage(ch,0,0)}
@@ -1097,7 +1075,7 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
     q.nb.style.transform='translateY('+(-26*Math.sin(Math.PI*Math.min(1,u*1.25))-10*d).toFixed(1)+'px) translateZ('+(40*d).toFixed(1)+'px) scale('+(1+.12*d).toFixed(3)+')';
   }
   function crumbs(nb){if(reduce)return;for(var k=0;k<9;k++){var e=document.createElement('i');e.className='crumb';
-      e.style.cssText='left:'+(62+Math.random()*30)+'%;top:'+(Math.random()*6)+'%;--dx:'+(Math.random()*90-30).toFixed(0)+'px;--dy:'+(140+Math.random()*260).toFixed(0)+'px;--rt:'+(Math.random()*500).toFixed(0)+'deg;animation-delay:'+(k*40)+'ms;width:'+(3+Math.random()*6).toFixed(1)+'px;background:'+['#5a2d16','#7d9a3a','#3a1a0b','#b9d65a','#f1dfb4'][k%5];
+      e.style.cssText='left:'+(62+Math.random()*30)+'%;top:'+(Math.random()*6)+'%;--dx:'+(Math.random()*90-30).toFixed(0)+'px;--dy:'+(140+Math.random()*260).toFixed(0)+'px;--rt:'+(Math.random()*500).toFixed(0)+'deg;animation-delay:'+(k*40)+'ms;width:'+(3+Math.random()*6).toFixed(1)+'px;background:'+['#5a2d16','#6e3a1e','#3a1a0b','#4a2412','#7a4628'][k%5];
       nb.appendChild(e);void e.offsetWidth;e.classList.add('go');setTimeout(function(x){return function(){x.remove()}}(e),1600)}}
   /* smooth peel / wrap-back animation */
   function peel(c,to,cb){if(!c)return;cancelAnimationFrame(c._raf);var from=c._u||0,t0=performance.now(),dur=reduce?1:1900*Math.abs(to-from)+1;

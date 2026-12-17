@@ -1010,19 +1010,16 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
     // base colour: date + cacao paste
     var bg=ga.createLinearGradient(0,0,W,H);bg.addColorStop(0,'#5f2f16');bg.addColorStop(.5,'#4b2311');bg.addColorStop(1,'#381a0a');ga.fillStyle=bg;ga.fillRect(0,0,W,H);
     var GR=['#6e3a1e','#3c1b0b','#56291a','#7d4a28','#2c1307','#633318'];
-    for(q=0;q<7000;q++){ga.globalAlpha=R(.12,.5);ga.fillStyle=GR[q%6];ga.beginPath();ga.arc(R(0,W),R(0,H),R(.6,2.8),0,7);ga.fill()}
-    for(q=0;q<260;q++){ga.globalAlpha=R(.2,.45);ga.strokeStyle=q%2?'#a06a3c':'#2e1408';ga.lineWidth=R(1,2.6);var x=R(0,W),y=R(0,H),a=R(0,6.3),l=R(5,15);ga.beginPath();ga.moveTo(x,y);ga.quadraticCurveTo(x+Math.cos(a+1)*l*.5,y+Math.sin(a+1)*l*.5,x+Math.cos(a)*l,y+Math.sin(a)*l);ga.stroke()}
     ga.globalAlpha=1;
     // base height: chewy lumps
     gh.fillStyle='rgb(70,70,70)';gh.fillRect(0,0,W,H);gh.globalCompositeOperation='lighter';
-    for(q=0;q<760;q++){var x1=R(0,W),y1=R(0,H),r1=R(8,46),hg=gh.createRadialGradient(x1,y1,0,x1,y1,r1);hg.addColorStop(0,'rgba(255,255,255,'+R(.05,.16).toFixed(3)+')');hg.addColorStop(1,'rgba(255,255,255,0)');gh.fillStyle=hg;gh.fillRect(x1-r1,y1-r1,r1*2,r1*2)}
+    for(q=0;q<160;q++){var x1=R(0,W),y1=R(0,H),r1=R(40,110),hg=gh.createRadialGradient(x1,y1,0,x1,y1,r1);hg.addColorStop(0,'rgba(255,255,255,'+R(.015,.035).toFixed(3)+')');hg.addColorStop(1,'rgba(255,255,255,0)');gh.fillStyle=hg;gh.fillRect(x1-r1,y1-r1,r1*2,r1*2)}
+    // fine pressed-paste relief: shape only, no colour change, so light makes it look real
+    for(q=0;q<2600;q++){var xb=R(0,W),yb=R(0,H),rb=R(2.5,9),up=rnd()<.62,bg2=gh.createRadialGradient(xb,yb,0,xb,yb,rb);
+      bg2.addColorStop(0,up?'rgba(255,255,255,'+R(.04,.09).toFixed(3)+')':'rgba(0,0,0,0)');bg2.addColorStop(1,'rgba(255,255,255,0)');
+      if(!up){gh.save();gh.globalCompositeOperation='source-over';gh.fillStyle='rgba(55,55,55,'+R(.25,.5).toFixed(2)+')';gh.beginPath();gh.ellipse(xb,yb,rb*.45,rb*.35,R(0,3),0,7);gh.fill();gh.restore();continue}
+      gh.fillStyle=bg2;gh.fillRect(xb-rb,yb-rb,rb*2,rb*2)}
     function hdome(p,x,y,r,amt){var hg2=gh.createRadialGradient(x-r*.2,y-r*.2,0,x,y,r*1.15);hg2.addColorStop(0,'rgba(255,255,255,'+amt+')');hg2.addColorStop(.7,'rgba(255,255,255,'+(amt*.6).toFixed(3)+')');hg2.addColorStop(1,'rgba(255,255,255,.04)');gh.fillStyle=hg2;path(gh,p);gh.fill()}
-    // same-colour chewy lumps: pressed fruit + nut paste, all one natural brown
-    for(q=0;q<260;q++){var lx=R(6,W-6),ly=R(6,H-6),lr=R(5,16)*S,lp=blobPts(lx,ly,lr,9,.35,R(.9,1.3),R(.7,1));
-      ga.save();ga.globalAlpha=R(.18,.38);ga.fillStyle=q%3?'#6a3a1e':'#4a2410';path(ga,lp);ga.fill();ga.restore();
-      hdome(lp,lx,ly,lr,R(.18,.34))}
-    // fine pressed grain on top
-    for(q=0;q<900;q++){ga.globalAlpha=R(.15,.35);ga.fillStyle=q%2?'#7a4628':'#3a1a0b';ga.beginPath();ga.ellipse(R(0,W),R(0,H),R(.8,2.2),R(.6,1.6),R(0,3),0,7);ga.fill()}
     ga.globalAlpha=1;
     gh.globalCompositeOperation='source-over';
     // soft-shadow helper: blurred height
@@ -1033,7 +1030,7 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
     function hgt(x,y){x=x<0?0:x>=W?W-1:x;y=y<0?0:y>=H?H-1:y;var o=(y*W+x)*4,e=-sdf(x,y);var pil=e<=0?0:e>46?1:Math.sin(e/46*Math.PI/2);return Hd[o]/255*.9+pil*1.1}
     for(var y5=0;y5<H;y5++){for(var x5=0;x5<W;x5++){var o=(y5*W+x5)*4;if(Od[o+3]<8){d[o+3]=0;continue}
       var nx=(hgt(x5-1,y5)-hgt(x5+1,y5))*4.6,ny=(hgt(x5,y5-1)-hgt(x5,y5+1))*4.6,nl=Math.sqrt(nx*nx+ny*ny+1);nx/=nl;ny/=nl;var nz=1/nl;
-      var df=nx*Lx+ny*Ly+nz*Lz;df=df<0?0:df;var sp=nx*Hx+ny*Hy+nz*Hz;sp=sp<0?0:sp;var s1=Math.pow(sp,55)*.5+Math.pow(sp,10)*.05;
+      var df=nx*Lx+ny*Ly+nz*Lz;df=df<0?0:df;var sp=nx*Hx+ny*Hy+nz*Hz;sp=sp<0?0:sp;var s1=Math.pow(sp,22)*.22+Math.pow(sp,6)*.05;
       var ao=1;if(Bd){var dh=(Bd[o]-Hd[o])/255;ao=dh>0?1-dh*2.4:1;if(ao<.45)ao=.45}
       var lit=(.26+1.02*df)*ao;
       d[o]=Math.min(255,d[o]*lit+s1*255);d[o+1]=Math.min(255,d[o+1]*lit+s1*235);d[o+2]=Math.min(255,d[o+2]*lit+s1*205);d[o+3]=Od[o+3]}}

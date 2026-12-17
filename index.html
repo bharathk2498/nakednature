@@ -418,9 +418,9 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
 .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-columns:1fr 1.1fr;align-items:center}
 .s3bg{position:absolute;inset:0;background:radial-gradient(46% 52% at 64% 52%,var(--glow,#F26C29),transparent 70%);opacity:.38;transition:background .8s}
 .s3bg:after{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 64% 52%,transparent 0 60px,rgba(238,224,200,.035) 60px 61px)}
-.s3caps{position:relative;z-index:2;padding-left:max(24px,calc((100vw - 1220px)/2 + 24px));height:340px}
-.cap{position:absolute;left:max(24px,calc((100vw - 1220px)/2 + 24px));right:0;top:0;opacity:0;transform:translateY(40px);transition:opacity .6s var(--ease),transform .7s var(--ease);pointer-events:none}
-.cap.on{opacity:1;transform:none}
+.s3caps{position:relative;z-index:2;padding-left:max(24px,calc((100vw - 1220px)/2 + 24px));display:grid;align-items:center}
+.cap{position:relative;grid-area:1/1;opacity:0;transform:translateY(40px);transition:opacity .3s var(--ease),transform .4s var(--ease);pointer-events:none}
+.cap.on{opacity:1;transform:none;transition:opacity .6s var(--ease) .25s,transform .7s var(--ease) .25s}
 .cap .n{font:400 17px/1 var(--sub);letter-spacing:.3em;color:var(--lime);margin-bottom:16px}
 .cap h3{font:900 clamp(60px,8vw,120px)/.86 var(--hand);margin-bottom:18px}
 .cap p{font-size:20px;opacity:.85;max-width:20em}
@@ -449,9 +449,9 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
 }
 @media(max-width:900px){
   .pin{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-items:start}
-  .s3caps{height:210px;padding:86px 22px 0}
-  .cap{left:22px;right:22px;top:86px;text-align:center}
-  .cap h3{font-size:clamp(46px,12vw,72px);margin-bottom:10px}
+  .s3caps{padding:84px 22px 0}
+  .cap{text-align:center}
+  .cap h3{font-size:clamp(42px,10vw,62px);margin-bottom:8px}
   .cap p{font-size:16px;margin:0 auto}
   .cap .n{margin-bottom:10px}
   #scube{--s:.82}
@@ -1127,7 +1127,7 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
       var a=(i/KEYS.length)*Math.PI*2+.3;items.push({el:d,a:a,r:.8+((i*37)%3)/10,rot:((i*53)%140)-70})});
     function seg(p,a,b){return Math.max(0,Math.min(1,(p-a)/(b-a)))}
     function io(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
-    var step=-1,lastP=-1;
+    var step=-1,lastP=-1;addEventListener('resize',function(){lastP=-1});
     function frame(){
       var r=sec.getBoundingClientRect();
       if(r.bottom>-50&&r.top<innerHeight+50){
@@ -1140,6 +1140,8 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
           cube.style.setProperty('--ry',ry.toFixed(2)+'deg');cube.style.setProperty('--rx',rx.toFixed(2)+'deg');
           cube.style.transform='scale(calc(var(--s) * '+(1-.12*b).toFixed(3)+')) rotateX(var(--rx)) rotateY(var(--ry))';
           frontBar.style.clipPath='inset(0 0 '+(u*100).toFixed(1)+'% 0)';inside.style.opacity=u>0?Math.min(1,u*5):0;
+          var sh=host.parentNode.getBoundingClientRect().height,base=innerWidth>900?1.22:.82,fit=Math.max(.42,Math.min(base,(sh-(innerWidth>900?90:50))/440));
+          host.style.setProperty('--s',fit.toFixed(3));
           var sr=host.parentNode.getBoundingClientRect(),RX=Math.min(sr.width/2-50,380),RY=Math.min(sr.height/2-55,330);
           host.querySelectorAll('.sd,.cap').forEach(function(el){el.style.opacity=(1-u).toFixed(2)});
           items.forEach(function(it,i){var e=Math.max(0,Math.min(1,b*1.15-(i%4)*.05));

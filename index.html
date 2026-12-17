@@ -419,11 +419,11 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
 .s3bg{position:absolute;inset:0;background:radial-gradient(46% 52% at 64% 52%,var(--glow,#F26C29),transparent 70%);opacity:.38;transition:background .8s}
 .s3bg:after{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 64% 52%,transparent 0 60px,rgba(238,224,200,.035) 60px 61px)}
 .s3caps{position:relative;z-index:2;padding-left:max(24px,calc((100vw - 1220px)/2 + 24px));display:grid;align-items:center}
-.cap{position:relative;grid-area:1/1;opacity:0;transform:translateY(40px);transition:opacity .3s var(--ease),transform .4s var(--ease);pointer-events:none}
-.cap.on{opacity:1;transform:none;transition:opacity .6s var(--ease) .25s,transform .7s var(--ease) .25s}
-.cap .n{font:400 17px/1 var(--sub);letter-spacing:.3em;color:var(--lime);margin-bottom:16px}
-.cap h3{font:900 clamp(60px,8vw,120px)/.86 var(--hand);margin-bottom:18px}
-.cap p{font-size:20px;opacity:.85;max-width:20em}
+.s3cap{position:relative;grid-area:1/1;opacity:0;transform:translateY(40px);transition:opacity .3s var(--ease),transform .4s var(--ease);pointer-events:none}
+.s3cap.on{opacity:1;transform:none;transition:opacity .6s var(--ease) .25s,transform .7s var(--ease) .25s}
+.s3cap .n{font:400 17px/1 var(--sub);letter-spacing:.3em;color:var(--lime);margin-bottom:16px}
+.s3cap h3{font:900 clamp(60px,8vw,120px)/.86 var(--hand);margin-bottom:18px}
+.s3cap p{font-size:20px;opacity:.85;max-width:20em}
 .s3stage{position:relative;height:100%;display:flex;align-items:center;justify-content:center;z-index:1}
 #scube{--s:1.22}
 #scube .front .bar{transition:none}
@@ -450,10 +450,10 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
 @media(max-width:900px){
   .pin{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-items:start}
   .s3caps{padding:84px 22px 0}
-  .cap{text-align:center}
-  .cap h3{font-size:clamp(42px,10vw,62px);margin-bottom:8px}
-  .cap p{font-size:16px;margin:0 auto}
-  .cap .n{margin-bottom:10px}
+  .s3cap{text-align:center}
+  .s3cap h3{font-size:clamp(42px,10vw,62px);margin-bottom:8px}
+  .s3cap p{font-size:16px;margin:0 auto}
+  .s3cap .n{margin-bottom:10px}
   #scube{--s:.82}
   .bi{width:60px;height:60px;margin:-30px}
   .s3prog{right:10px}
@@ -611,10 +611,10 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
   <div class="pin">
     <div class="s3bg" id="s3bg"></div>
     <div class="s3caps">
-      <div class="cap on"><div class="n">01 · MEET THE BAR</div><h3>Wild by<br><span class="wild">NATURE.</span></h3><p>Fruit, nuts and seeds in one chewy 50g bar. Keep scrolling.</p></div>
-      <div class="cap"><div class="n">02 · NOTHING TO HIDE</div><h3>Read the<br><span class="wild">BACK.</span></h3><p>Real ingredients you can see, say and trust.</p></div>
-      <div class="cap"><div class="n">03 · UNWRAP IT</div><h3>Chewy.<br><span class="wild">CHUNKY.</span></h3><p>Packed with real pistachio chunks and a hit of cacao.</p></div>
-      <div class="cap"><div class="n">04 · THE NAKED TRUTH</div><h3>Fruit + nuts<br><span class="wild">+ SEEDS.</span></h3><p>8g of plant protein. Nothing artificial. That's it.</p></div>
+      <div class="s3cap on"><div class="n">01 · MEET THE BAR</div><h3>Wild by<br><span class="wild">NATURE.</span></h3><p>Fruit, nuts and seeds in one chewy 50g bar. Keep scrolling.</p></div>
+      <div class="s3cap"><div class="n">02 · NOTHING TO HIDE</div><h3>Read the<br><span class="wild">BACK.</span></h3><p>Real ingredients you can see, say and trust.</p></div>
+      <div class="s3cap"><div class="n">03 · UNWRAP IT</div><h3>Chewy.<br><span class="wild">CHUNKY.</span></h3><p>Packed with real pistachio chunks and a hit of cacao.</p></div>
+      <div class="s3cap"><div class="n">04 · THE NAKED TRUTH</div><h3>Fruit + nuts<br><span class="wild">+ SEEDS.</span></h3><p>8g of plant protein. Nothing artificial. That's it.</p></div>
     </div>
     <div class="s3stage"><div class="burst" id="burst"></div><div class="cubehost" id="scube"></div></div>
     <div class="s3prog" id="s3prog"><i class="on"></i><i></i><i></i><i></i></div>
@@ -1119,7 +1119,7 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
   /* ---------- scroll story: turn, flip, unwrap, burst ---------- */
   (function(){
     var sec=document.getElementById('journey'),host=document.getElementById('scube'),cube=makeCube(host,'pistachio');
-    var frontBar=host.querySelector('.front .bar'),inside=host.querySelector('.inside'),caps=sec.querySelectorAll('.cap'),dots=sec.querySelectorAll('.s3prog i'),bg=document.getElementById('s3bg');
+    var frontBar=host.querySelector('.front .bar'),inside=host.querySelector('.inside'),caps=sec.querySelectorAll('.s3cap'),dots=sec.querySelectorAll('.s3prog i'),bg=document.getElementById('s3bg');
     var GLOW=['#F26C29','#C6D92E','#F06EA9','#FFDD00'];
     var KEYS=['pistachio','date','cacao','seeds','pistachio','pepita','pea','sesame','leaf','drop','pistachio','orange'];
     var burst=document.getElementById('burst'),items=[];

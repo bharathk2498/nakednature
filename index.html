@@ -116,8 +116,39 @@ nav .btn{padding:12px 20px 11px;font-size:18px;opacity:1}
 .stage .b1,.stage .b2{position:absolute;top:50%;left:50%}
 .stage .b1{--s:1.14;transform:translate(-108%,-52%) rotate(-11deg) translateZ(40px)}
 .stage .b2{--s:1.14;transform:translate(4%,-46%) rotate(9deg) translateZ(80px)}
-.stage .b1 .bar{animation:bob 6.5s ease-in-out infinite}
-.stage .b2 .bar{animation:bob 6.5s ease-in-out -3.2s infinite}
+.stage .b1 .cubehost{animation:bob 6.5s ease-in-out infinite;cursor:pointer}
+.stage .b2 .cubehost{animation:bob 6.5s ease-in-out -3.2s infinite;cursor:pointer}
+.stage .cube{transition:transform 1.1s var(--spring)}
+
+/* ---------- real 3D pack ---------- */
+.cubehost{width:calc(170px*var(--s,1));height:calc(440px*var(--s,1));position:relative;perspective:1500px;flex:none}
+.cubehost:after{content:"";position:absolute;left:10%;right:10%;bottom:-34px;height:34px;background:radial-gradient(closest-side,rgba(0,0,0,.38),transparent);filter:blur(5px);z-index:-1}
+.cube{position:absolute;left:50%;top:50%;width:170px;height:440px;margin:-220px 0 0 -85px;transform-style:preserve-3d;
+  transform:scale(var(--s,1)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.cube .face{position:absolute;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.cube .front,.cube .back{left:0;top:0;width:170px;height:440px}
+.cube .front{transform:translateZ(17px)}
+.cube .back{transform:rotateY(180deg) translateZ(17px)}
+.cube .bar{transform:none;filter:none}
+.cube .sd{top:9px;height:422px;width:34px;left:68px;background:linear-gradient(180deg,var(--top) 0 113px,#2a151c 113px);overflow:hidden}
+.cube .sd:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.45),rgba(255,255,255,.08) 45%,rgba(0,0,0,.35))}
+.cube .sd.l{transform:rotateY(-90deg) translateZ(85px)}
+.cube .sd.r{transform:rotateY(90deg) translateZ(85px)}
+.cube .cap{left:0;top:203px;width:170px;height:34px;background:var(--top)}
+.cube .cap.t{transform:rotateX(90deg) translateZ(211px)}
+.cube .cap.b{transform:rotateX(-90deg) translateZ(211px);background:#1c0d13}
+/* unwrap: wrapper peels away to reveal the bar */
+.cube .inside{position:absolute;left:22px;right:22px;top:46px;bottom:46px;border-radius:18px;background:var(--choc);
+  box-shadow:inset 0 -10px 18px rgba(0,0,0,.35),inset 0 8px 14px rgba(255,255,255,.12);overflow:hidden;opacity:0;transition:opacity .3s}
+.cube .inside:before{content:"";position:absolute;inset:0;background:var(--chunks)}
+.cube .inside:after{content:"";position:absolute;inset:0;border-radius:18px;box-shadow:inset 0 0 0 3px rgba(0,0,0,.18),inset 6px 0 10px rgba(255,255,255,.1)}
+.cube .inside b{position:absolute;left:10px;right:10px;bottom:14px;background:rgba(34,17,26,.82);border-radius:10px;padding:6px 0 5px;z-index:1;text-align:center;font:400 11px/1.2 var(--sub);letter-spacing:.14em;color:var(--cream)}
+.cube .front .bar{clip-path:inset(0 0 0 0);transition:clip-path 1s cubic-bezier(.7,0,.2,1)}
+.unwrapped .cube .front .bar{clip-path:inset(0 0 100% 0)}
+.unwrapped .cube .inside{opacity:1}
+.ctrls{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:40px}
+.ctrls .turn{margin-top:0}
+.turn.alt{background:var(--cream);color:var(--plum)}
 @keyframes bob{50%{translate:0 -16px}}
 .float{position:absolute;will-change:transform;transition:transform .6s var(--ease)}
 .float svg{width:100%;height:100%;animation:spin 14s ease-in-out infinite alternate}
@@ -154,8 +185,8 @@ nav .btn{padding:12px 20px 11px;font-size:18px;opacity:1}
 .pill{font:400 16px/1 var(--sub);letter-spacing:.1em;padding:9px 13px 8px;border-radius:999px;background:var(--plum);color:var(--cream)}
 .pill.o{background:transparent;color:var(--plum);box-shadow:inset 0 0 0 2px var(--plum)}
 .fbar{--s:1.25;position:relative}
-.fbar .barbox{transition:transform .7s var(--spring),opacity .4s}
-.fbar.swap .barbox{transform:translateY(40px) rotate(14deg) scale(.85);opacity:0}
+.fbar .cubehost{transition:transform .7s var(--spring),opacity .4s}
+.fbar.swap .cubehost{transform:translateY(40px) rotate(14deg) scale(.85);opacity:0}
 .fbar:before{content:"";position:absolute;left:50%;bottom:-30px;width:230px;height:40px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(0,0,0,.35),transparent);filter:blur(4px)}
 .fbar{display:flex;flex-direction:column;align-items:center}
 .flip{perspective:1300px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
@@ -188,7 +219,8 @@ nav .btn{padding:12px 20px 11px;font-size:18px;opacity:1}
 .bk-nn{position:absolute;top:66px;left:50%;transform:translateX(-50%);width:34px;height:34px;border-radius:50%;border:2.5px solid var(--plum);color:var(--plum);display:flex;align-items:center;justify-content:center;font:900 15px/1 var(--hand)}
 .bk-h{margin-top:56px;font:400 13px/1 var(--sub);letter-spacing:.2em;align-self:flex-start}
 .bk-list{list-style:none;align-self:stretch;text-align:left;margin-top:6px}
-.bk-list li{display:flex;align-items:center;gap:6px;font:400 11.5px/1 var(--sub);letter-spacing:.08em;padding:3.2px 0;border-bottom:1px dashed rgba(238,224,200,.14);opacity:0;transform:translateX(-8px);transition:opacity .4s,transform .4s}
+.bk-list li{display:flex;align-items:center;gap:6px;font:400 11.5px/1 var(--sub);letter-spacing:.08em;padding:3.2px 0;border-bottom:1px dashed rgba(238,224,200,.14);transition:opacity .4s,transform .4s}
+.fbar:not(.flipped) .bk-list li{opacity:0;transform:translateX(-8px)}
 .bk-list li i{width:7px;height:7px;border-radius:50%;flex:none}
 .bk-list li.star{font-size:12.5px}
 .flipped .bk-list li{opacity:1;transform:none;transition-delay:calc(.35s + var(--k)*60ms)}
@@ -490,8 +522,8 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
         <div class="float" data-d="-2" style="width:80px;height:80px;bottom:12%;left:2%" data-ing="date"></div>
         <div class="float" data-d="1" style="width:64px;height:64px;top:44%;left:-2%" data-ing="leaf"></div>
         <div class="float" data-d="-1.4" style="width:70px;height:70px;top:40%;right:-3%" data-ing="seeds"></div>
-        <div class="b1"><div class="barbox"><div class="bar" data-bar="pistachio"></div></div></div>
-        <div class="b2"><div class="barbox"><div class="bar" data-bar="orange"></div></div></div>
+        <div class="b1"><div class="cubehost" data-cube="pistachio" title="Tap to turn it over"></div></div>
+        <div class="b2"><div class="cubehost" data-cube="orange" title="Tap to turn it over"></div></div>
       </div>
     </div>
   </div>
@@ -521,15 +553,13 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
       <div class="fbar" id="fbar">
         <div class="flipwrap">
         <div class="orbit" id="orbit" aria-hidden="true"></div>
-        <div class="flip" id="flip" aria-label="Drag to spin the bar and see the ingredients">
-          <div class="card3d" id="card3d">
-            <div class="face front"><div class="barbox"><div class="bar" data-bar="pistachio" id="fbarEl"></div></div></div>
-            <div class="face back"><div class="barbox"><div class="bar" id="fbackEl"></div></div></div>
-          </div>
+        <div class="flip" id="flip" aria-label="Drag to turn the bar in 3D and see the ingredients"><div class="cubehost" id="fcube"></div></div>
         </div>
+        <div class="ctrls">
+          <button class="turn" id="turn" type="button"><span class="ic">↻</span> <span id="turnTxt">Turn it over</span></button>
+          <button class="turn alt" id="unwrap" type="button"><span class="ic">✂</span> <span id="unTxt">Unwrap it</span></button>
         </div>
-        <button class="turn" id="turn" type="button"><span class="ic">↻</span> <span id="turnTxt">Turn it over</span></button>
-        <div class="hint">DRAG TO SPIN · SEE WHAT'S INSIDE</div>
+        <div class="hint">DRAG ANY WAY TO TURN IT IN 3D</div>
       </div>
       <div class="fside">
         <h4>WHAT MAKES IT WILD</h4>
@@ -832,6 +862,22 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
       '<div class="bk-fine">Prototype: indicative ingredients. Final list from pack artwork.</div></div>';
   }
 
+
+  /* builds a real 3D pack: front, back, two sides, two ends, and the bar inside */
+  function chunks(cols){var s=['radial-gradient(120% 40% at 50% 0%,rgba(255,255,255,.22),transparent 60%)'];
+    for(var i=0;i<16;i++){var x=(i*41+11)%82+9,y=(i*29+7)%88+6,rx=6+(i*7)%7,ry=5+(i*5)%6;
+      s.push('radial-gradient('+rx+'px '+ry+'px at '+x+'% '+y+'%,'+cols[i%cols.length]+' 70%,rgba(0,0,0,.25) 85%,transparent 100%)')}
+    for(var j=0;j<26;j++){var a=(j*53+5)%92+4,b=(j*31+3)%94+3;s.push('radial-gradient(1.6px 2.4px at '+a+'% '+b+'%,'+(j%3?'#1b0c08':'#F3E2BE')+' 99%,transparent)')}
+    s.push('linear-gradient(160deg,#84502f,#5a2d18 55%,#3f1e10)');return s.join(',')}
+  var INSIDE={pistachio:chunks(['#95C940','#C6D92E','#6FA02B']),orange:chunks(['#F7941D','#812990','#F06EA9']),mac:chunks(['#F3E2BE','#812990','#FFF6E0'])};
+  function makeCube(host,key){var b=BARS[key];
+    host.innerHTML='<div class="cube" style="--top:'+b.top+';--choc:#6b3a24;--chunks:'+INSIDE[key]+'">'+
+      '<div class="face front"><div class="inside"><b>THE BAR ITSELF<br>CHEWY · CHUNKY · 50G</b></div><div class="bar"></div></div>'+
+      '<div class="face back"><div class="bar"></div></div><div class="face sd l"></div><div class="face sd r"></div><div class="face cap t"></div><div class="face cap b"></div></div>';
+    drawBar(host.querySelector('.front .bar'),key);drawBack(host.querySelector('.back .bar'),key);
+    return host.querySelector('.cube');
+  }
+
   /* ---------- hero word ---------- */
   var words=['CHEWSY','NUTTY','WILD','NAKED','FRUITY'],wi=0,w=document.getElementById('word');
   wild(w);
@@ -867,7 +913,7 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
     {key:'mac',name:'MACADAMIA + FIG',c:'#E3D2AE',avoid:['#C6D92E','#F7941D'],ghost:'MACADAMIA',desc:'Buttery Aussie macadamias with sweet fig. Our next wild flavour is nearly here.',pills:['COMING SOON','8G PROTEIN','VEGAN FRIENDLY'],
      keys:[['mac','Macadamia','Buttery, creamy, Aussie'],['fig','Fig','Jammy and sweet'],['date','Dates','The chewy base you love']]}
   ];
-  var sec=document.getElementById('flavours'),fbar=document.getElementById('fbar'),fbarEl=document.getElementById('fbarEl'),cur=0;
+  var sec=document.getElementById('flavours'),fbar=document.getElementById('fbar'),cur=0;
   function setF(i,instant){
     cur=i;var f=F[i];
     sec.style.background=f.c;
@@ -878,8 +924,9 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
       document.getElementById('fdesc').textContent=f.desc;
       document.getElementById('fpills').innerHTML=f.pills.map(function(p,k){return '<span class="pill'+(k?' o':'')+'">'+p+'</span>'}).join('');
       document.getElementById('fkeys').innerHTML=f.keys.map(function(k){return '<div class="key">'+ING[k[0]]+'<div><b>'+k[1]+'</b><span>'+k[2]+'</span></div></div>'}).join('');
-      drawBar(fbarEl,f.key);
-      drawBack(document.getElementById('fbackEl'),f.key);
+      makeCube(document.getElementById('fcube'),f.key);fbar.classList.remove('unwrapped');
+      var un=document.getElementById('unTxt');if(un)un.textContent='Unwrap it';
+      document.getElementById('unwrap').style.display=f.key==='mac'?'none':'';
       var IK={Pistachios:'pistachio',Orange:'orange',Figs:'fig',Macadamias:'mac',Dates:'date',Cacao:'cacao','Chia seeds':'seeds',Pepitas:'pepita','Pea protein':'pea','Sesame seeds':'sesame'};
       var POS=[[-170,-235],[172,-205],[-178,-20],[178,10],[-168,205],[170,235]];
       var star=BACK[f.key].star,list=star.concat(['Dates','Cacao','Pepitas','Chia seeds','Pea protein','Sesame seeds']).slice(0,6);
@@ -894,36 +941,46 @@ footer{background:var(--plum2);padding:90px 0 30px;overflow:hidden}
   document.querySelectorAll('.ftab').forEach(function(t){t.addEventListener('click',function(){setF(+t.dataset.f)})});
   setF(0,true);
 
-  /* ---------- spin the bar: front <-> back of pack ---------- */
-  var card=document.getElementById('card3d'),flip=document.getElementById('flip'),turnTxt=document.getElementById('turnTxt');
-  var ry=0,drag=false,sx0=0,base=0,moved=0;
-  function setRy(v,snap){
-    ry=v;card.style.setProperty('--ry',v+'deg');
-    if(snap){var back=Math.abs(Math.round(v/180))%2===1;fbar.classList.toggle('flipped',back);turnTxt.textContent=back?'Show the front':'Turn it over'}
+  /* ---------- real 3D pack: drag any way, tap to flip, unwrap ---------- */
+  var flip=document.getElementById('flip'),fcube=document.getElementById('fcube'),turnTxt=document.getElementById('turnTxt');
+  var st={rx:-8,ry:0,vy:0,tgt:null,drag:false,last:0,lx:0,ly:0,moved:0,back:false};
+  function face(){return Math.round(st.ry/180)*180}
+  function tick(now){
+    if(!st.drag){
+      if(st.tgt!=null){st.ry+=(st.tgt-st.ry)*.085;if(Math.abs(st.tgt-st.ry)<.4){st.ry=st.tgt;st.tgt=null}}
+      else if(Math.abs(st.vy)>.05){st.ry+=st.vy;st.vy*=.95}
+      else if(now-st.last>1800&&!reduce){st.ry+=(face()+16*Math.sin(now/1100)-st.ry)*.025}
+      st.rx+=((reduce?0:-8+5*Math.sin(now/1500))-st.rx)*.05;
+    }
+    var c=fcube.querySelector('.cube');
+    if(c){c.style.setProperty('--ry',st.ry.toFixed(2)+'deg');c.style.setProperty('--rx',st.rx.toFixed(2)+'deg')}
+    var back=Math.cos(st.ry*Math.PI/180)<0;
+    if(back!==st.back){st.back=back;fbar.classList.toggle('flipped',back);turnTxt.textContent=back?'Show the front':'Turn it over'}
+    requestAnimationFrame(tick);
   }
-  window.__resetFlip=function(){setRy(0,true)};
-  flip.addEventListener('pointerdown',function(e){drag=true;moved=0;sx0=e.clientX;base=ry;card.classList.add('drag');try{flip.setPointerCapture(e.pointerId)}catch(_){}});
-  flip.addEventListener('pointermove',function(e){if(!drag)return;var dx=e.clientX-sx0;moved=Math.max(moved,Math.abs(dx));setRy(base+dx*.7)});
-  function end(){if(!drag)return;drag=false;card.classList.remove('drag');
-    if(moved<6){setRy(Math.round(base/180)*180+180,true)}else{setRy(Math.round(ry/180)*180,true)}}
+  requestAnimationFrame(tick);
+  window.__resetFlip=function(){st.ry=0;st.tgt=null;st.vy=0};
+  flip.addEventListener('pointerdown',function(e){st.drag=true;st.moved=0;st.lx=e.clientX;st.ly=e.clientY;st.vy=0;st.tgt=null;try{flip.setPointerCapture(e.pointerId)}catch(_){}});
+  flip.addEventListener('pointermove',function(e){if(!st.drag)return;var dx=e.clientX-st.lx,dy=e.clientY-st.ly;st.lx=e.clientX;st.ly=e.clientY;
+    st.moved+=Math.abs(dx)+Math.abs(dy);st.ry+=dx*.55;st.rx=Math.max(-45,Math.min(45,st.rx-dy*.4));st.vy=dx*.55;st.last=performance.now()});
+  function end(){if(!st.drag)return;st.drag=false;st.last=performance.now();if(st.moved<6){st.vy=0;st.tgt=face()+180}}
   flip.addEventListener('pointerup',end);flip.addEventListener('pointercancel',end);
-  document.getElementById('turn').addEventListener('click',function(){setRy(Math.round(ry/180)*180+180,true)});
-  // one-time wiggle so people know it spins
-  var wig=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!reduce){wig.disconnect();
-    setTimeout(function(){setRy(-38)},500);setTimeout(function(){setRy(0,true)},1200)}},{threshold:.6});
+  document.getElementById('turn').addEventListener('click',function(){st.vy=0;st.tgt=face()+180;st.last=performance.now()});
+  document.getElementById('unwrap').addEventListener('click',function(){
+    var on=!fbar.classList.contains('unwrapped');
+    if(on&&st.back){st.tgt=face()+180}
+    st.last=performance.now();
+    fbar.classList.toggle('unwrapped',on);document.getElementById('unTxt').textContent=on?'Wrap it back':'Unwrap it';
+  });
+  // first view: one full showcase spin so people know it's 3D
+  var wig=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!reduce){wig.disconnect();setTimeout(function(){st.tgt=face()+360},400)}},{threshold:.55});
   wig.observe(flip);
 
-  /* hero bars: tap/click = full 3D spin, then jump to that flavour's spin view */
+  /* hero packs: real 3D, tap to see the back */
   stage.style.pointerEvents='auto';
-  stage.querySelectorAll('.b1 .barbox,.b2 .barbox').forEach(function(bx,i){
-    bx.style.cursor='pointer';bx.title='Tap to spin';
-    bx.addEventListener('click',function(){
-      if(bx.classList.contains('spin360'))return;
-      bx.classList.add('spin360');
-      setTimeout(function(){bx.classList.remove('spin360');setF(i);
-        document.getElementById('flavours').scrollIntoView({behavior:reduce?'auto':'smooth'});
-        setTimeout(function(){setRy(180,true)},reduce?0:900)},900);
-    });
+  stage.querySelectorAll('[data-cube]').forEach(function(h){
+    var c=makeCube(h,h.dataset.cube),r=0;
+    h.addEventListener('click',function(){r+=180;c.style.setProperty('--ry',r+'deg')});
   });
 
   /* ---------- count up ---------- */
